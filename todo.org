@@ -1,0 +1,12 @@
+* work
+* personal
+*** TODO personal todo test :personal:
+    SCHEDULED: <2025-11-12 Wed 16:00>
+   This is a test 1
+   some thing else 
+   - [ ] Some checkboxes
+   - [ ] more stuff
+   - [ ] et voile
+                   
+* finance
+* music
