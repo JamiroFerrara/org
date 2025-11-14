@@ -1,5 +1,5 @@
 * DTM 11-2025
-** PEND [#A] 2 - Campo consegne clienti - Sicronizzazione anche in scrittura con i campi di AHR per: Referente - consegne - giorno chiusura - telefono - note di consegna - mail su sedi e destinazioni interfaccairsi con Software200
+** PEND [#A] 2 - Campo consegne clienti - Sicronizzazione anche in scrittura con i campi di AHR per: Referente - consegne - giorno chiusura - telefono - note di consegna - mail su sedi e destinazioni interfaccairsi con Software200 :evo:sync:
    "NOV - Rilascioato in versione 2.3.2
     Da verificare i 3 campi in descrizione"
 
@@ -11,18 +11,27 @@
    CLOSED: [2025-11-14 Fri 10:04]
 ** DONE [#C] 10 - Mancata rilettura ordine - ordini 01/08/2025–05/08/2025 non presentati :sync:ordini:
    CLOSED: [2025-11-14 Fri 10:05]
-** TODO [#C] 11 - rilettura fatture - cliente 8252 Fondazione Serlini non vede ddt/fatture post 15/07/2025 :sync:fatture:bug:
+** TODO [#B] 11 - rilettura fatture - cliente 8252 Fondazione Serlini non vede ddt/fatture post 15/07/2025 :sync:fatture:bug:
    - Note taken on [2025-11-14 Fri 10:16] \\
      NOV - Rilettura SYNC Fatture (Ticket Multipli)
-** TODO [#C] 12 - lettura fatture web-mobile - cc 10948 Cotti Piccinelli mancano fatture varie :bug:sync:fatture:
+** TODO [#B] 12 - lettura fatture web-mobile - cc 10948 Cotti Piccinelli mancano fatture varie :bug:sync:fatture:
    - Note taken on [2025-11-14 Fri 10:16] \\
      NOV - Rilettura SYNC Fatture (Ticket Multipli)
 ** TODO [#B] 13 - lettura ordini evasi caso con dcz - problema lettura evasioni ordini 6216/6215 (dcz) :evasi:sync:bug:
+   - Note taken on [2025-11-14 Fri 15:39] \\
+     Secondo francesca ci sono ordini anche lato nostro che non vengono evasi
+     correttamente. Da verificare
    - Note taken on [2025-11-14 Fri 10:16] \\
      NOV - i casi segnalati sono stati modificati post sincronizzazione. 
      Se moificati a posteriori, non risincronizziamo nuovamente. Se necessario, richiesto supporto AHR e consideata EVOLUTIVA
+
 ** TODO [#B] 14 - lettura ordini evasi - ordini da crm nuovo risultano da evadere anche se già evasi :evasi:ordini:sync:bug:
-** TODO [#A] 15 - Copie di listino personalizzato - duplicazione listino categoria non funziona :listino:bug:
+** TODO [#A] 15 - Copie di listino personalizzato - duplicazione listino categoria non funziona :listino:bug:segnalazione:
+   - Note taken on [2025-11-14 Fri 16:12] \\
+     Task di rundeck che viene eseguito ma sembrerebbe non duplicare i listini di
+     categoria.
+     
+     Verificare SD-49556
 ** TODO [#C] 16 - I: Errore rosso su inserimento nota - errore segnalato ma nota salvata :bug:note:
    - Note taken on [2025-11-14 Fri 10:17] \\
      NOV - È già possibile inserire 2 articoli. 
@@ -40,7 +49,9 @@
      Non chiaro come replicare.
    - Note taken on [2025-11-14 Fri 10:17] \\
      Quando viene premuto il tasto "salva" non procede al caricamento e successivamente ha dato l'errore
-** TODO [#A] 19 - ordinamento per famiglia - stampe offerte non rispettano raggruppamento per famiglia CRM :word:bug:
+** TODO [#A] 19 - ordinamento per famiglia - stampe offerte non rispettano raggruppamento per famiglia CRM :word:bug:segnalazione:
+   - Note taken on [2025-11-14 Fri 16:14] \\
+     Verificare segnalazione: SD-49572
    - Note taken on [2025-11-14 Fri 10:17] \\
      è stato modificato il template, utilizza una vecchia versione.
      Se possibile, riepire eventuali spazi vuoti
@@ -52,26 +63,24 @@
      All'interno delle offerte è necessario avere il campo "articolo acquistato" collegato.
      Da evidenziare con un colore la riga.
      Range temporale: Acquistato negli ultimi  2 anni
-** TODO [#A] 21 -  stampa offerta - indicare “IN COMODATO” se flag attivo :word:offerte:bug:
+** TODO [#B] 21 -  stampa offerta - indicare “IN COMODATO” se flag attivo :word:offerte:bug:
    - Note taken on [2025-11-14 Fri 10:18] \\
      Da aggiornare il template.
 ** TODO [#B] 22 - stampa offerta word/pdf - aggiornare modello caratteri :evo:word:
    - Note taken on [2025-11-14 Fri 10:41] \\
      Mail 06/09/2025
      - [ ] Capisici a chi é stata inviata questa e-mail
-** TODO [#A] 23 - visualizzazione schermata - migliorare leggibilità prezzi (es. 70000 → 70.000,00) :offerte:bug:visual:
+** TODO [#B] 23 - visualizzazione schermata - migliorare leggibilità prezzi (es. 70000 → 70.000,00) :offerte:bug:visual:
    - Note taken on [2025-11-14 Fri 10:18] \\
      Nella schermata dell'ordine è corretto, in offerta no
-** TODO [#A] 24 - visualizzazione prezzo acquisto - evidenziare in rosso articoli con prezzo Acq. 0,00 :offerte:evo:visual:
+** TODO [#B] 24 - visualizzazione prezzo acquisto - evidenziare in rosso articoli con prezzo Acq. 0,00 :offerte:evo:visual:
 ** TODO [#C] 25 - visualizzazione schermata - riquadro numero offerta colorato in base a stato :evo:visual:
-** TODO [#A] 26 - Ricerca offerte - preimpostare stato “Da autorizzare” :offerte:evo:
+** TODO [#B] 26 - Ricerca offerte - preimpostare stato “Da autorizzare” :offerte:evo:
    - Note taken on [2025-11-14 Fri 10:18] \\
      Come avviene sugli ordini
 ** PEND [#C] 27 - visualizzazione schermata - mostrare numero offerta anche nel menù di inserimento :visual:evo:
-** TODO [#A] 28 - ERRORE CONTATORE - numerazione offerte deve essere consecutiva anche se cancellate dall’agente :offerte:bug:
-   - Note taken on [2025-11-14 Fri 10:18] \\
-     NOV - Bug non replicabile, richiesti più dettagli.
-** TODO [#A] 29 - visualizzazione schermata - aggiungere simbolo % su sconto :bug:visual:
+** PEND [#C] 28 - ERRORE CONTATORE - numerazione offerte deve essere consecutiva anche se cancellate dall’agente :offerte:bug:
+** TODO [#B] 29 - visualizzazione schermata - aggiungere simbolo % su sconto :bug:visual:
 ** TODO [#A] 30 - e-mail - invio notifiche nuova offerta a offerte@deterchimica.it :mail:offerte:
    - Note taken on [2025-11-14 Fri 10:18] \\
      Ricevere una email già presente - da riattivare.
@@ -79,7 +88,7 @@
 ** TODO [#B] 31 - ordinamento Articoli in ordine mobile→web - ordinamento alfanumerico, numerici prima :ordini:evo:visual:
    - Note taken on [2025-11-14 Fri 10:18] \\
      ESIGENZA DIVERSA RISPETTO ALLE OFFERTE
-** TODO [#A] 32 - Bug sostituzione articolo ordine - prezzo personalizzato non mantenuto :ordini:evo:
+** TODO [#B] 32 - Bug sostituzione articolo ordine - prezzo personalizzato non mantenuto :ordini:evo:
    - Note taken on [2025-11-14 Fri 10:18] \\
      Nota di Novigo sul file 2025_06_20: 
      Il comportamento rispecchia la logica implementata:  originariamente quando si cambiava l’articolo venivano resettati tutti i dati modificabili (sconti, etc). 
@@ -131,7 +140,7 @@
    - Note taken on [2025-11-14 Fri 10:59] \\
      Per prezzi con sconto sia visibile in fattura che non visibili in fattura sottolineare errore 
      di cella sia su sconto (rosso dal 30.99% in su) che ricarico (rosso da 33.99% in giù)
-** TODO [#A] 40 - salvataggio ordine - modificare “informazioni aggiuntive” anche senza modifica avanzata :ordini:evo:visual:
+** TODO [#B] 40 - salvataggio ordine - modificare “informazioni aggiuntive” anche senza modifica avanzata :ordini:evo:visual:
    - Note taken on [2025-11-14 Fri 10:19] \\
      Da verificare - sono modalità di visualizzazione separate. Possibile lasciare tutti i campi in modfica
 ** DONE [#A] 41 - etichette colonna - SM: rendere “SI” in grassetto; stessa cosa per comodato :ordini:visual:evo:
@@ -235,7 +244,7 @@
    - Note taken on [2025-11-14 Fri 11:14] \\
      Inserimento nuovo articolo. Inserito non in fondo. È necessario che venga inserito sempre di seguito agli altri.
      È avvenuto quando è stata modificata un'offerta in giorni successivi. La modifica effettuata è stata: inserimento di articolo (dettaglio offerta)
-** TODO [#A] 72 - descrizione articolo - inserire limite massimo caratteri lato CRM :ordini:offerte:evo:
+** TODO [#B] 72 - descrizione articolo - inserire limite massimo caratteri lato CRM :ordini:offerte:evo:
    - Note taken on [2025-11-14 Fri 12:17] \\
      Mail Jamiro ->
      Giusto una nota di servizio. 
