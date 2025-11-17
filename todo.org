@@ -5,7 +5,7 @@
 
 ** DONE [#A] 5 - Estrazione offerte campo codice articolo - richiesta rimozione spazi vuoti nei codici articolo in export Excel :bug:offerte:
    CLOSED: [2025-11-17 Mon 11:45]
-   - Note taken on [2025-11-17 Mon 11:49] \\
+   -  [2025-11-17 Mon 11:49] \\
      Rimozione degli spazi vuoti colonna "codiceart." implementata.
      
      Questi dati sono stati importati da AdHoc e di gli spazi vuoti sono presenti
@@ -24,115 +24,109 @@
    CLOSED: [2025-11-14 Fri 10:04]
 ** DONE [#C] 10 - Mancata rilettura ordine - ordini 01/08/2025–05/08/2025 non presentati :sync:ordini:
    CLOSED: [2025-11-14 Fri 10:05]
-** TODO [#B] 11 - rilettura fatture - cliente 8252 Fondazione Serlini non vede ddt/fatture post 15/07/2025 :sync:fatture:bug:
-   - Note taken on [2025-11-14 Fri 10:16] \\
-     NOV - Rilettura SYNC Fatture (Ticket Multipli)
-** TODO [#B] 12 - lettura fatture web-mobile - cc 10948 Cotti Piccinelli mancano fatture varie :bug:sync:fatture:
-   - Note taken on [2025-11-14 Fri 10:16] \\
-     NOV - Rilettura SYNC Fatture (Ticket Multipli)
-** TODO [#B] 13 - lettura ordini evasi caso con dcz - problema lettura evasioni ordini 6216/6215 (dcz) :evasi:sync:bug:
-   - Note taken on [2025-11-14 Fri 15:39] \\
-     Secondo francesca ci sono ordini anche lato nostro che non vengono evasi
-     correttamente. Da verificare
-   - Note taken on [2025-11-14 Fri 10:16] \\
-     NOV - i casi segnalati sono stati modificati post sincronizzazione. 
-     Se moificati a posteriori, non risincronizziamo nuovamente. Se necessario, richiesto supporto AHR e consideata EVOLUTIVA
-
-** TODO [#B] 14 - lettura ordini evasi - ordini da crm nuovo risultano da evadere anche se già evasi :evasi:ordini:sync:bug:
 ** TODO [#A] 15 - Copie di listino personalizzato - duplicazione listino categoria non funziona :listino:bug:segnalazione:
-   - Note taken on [2025-11-14 Fri 16:12] \\
+   -  [2025-11-14 Fri 16:12] \\
      Task di rundeck che viene eseguito ma sembrerebbe non duplicare i listini di
      categoria.
      
      Verificare SD-49556
 ** TODO [#C] 16 - I: Errore rosso su inserimento nota - errore segnalato ma nota salvata :bug:note:
-   - Note taken on [2025-11-14 Fri 10:17] \\
+   -  [2025-11-14 Fri 10:17] \\
      NOV - È già possibile inserire 2 articoli. 
      Non disponibile la segnalazione di errore. 
      Necessaria?
 ** TODO [#B] 17 - R: web/offerta/articolo doppio - consentire articolo duplicato solo da Backoffice :offerte:evo:
-   - Note taken on [2025-11-17 Mon 14:22] \\
+   -  [2025-11-17 Mon 14:22] \\
      L'articolo duplicato é consentito, ma manca l'errore di avviso per l'ordine al
      momento.
-   - Note taken on [2025-11-14 Fri 10:33] \\
+   -  [2025-11-14 Fri 10:33] \\
      Web/offerte/inserimento offerta/ 
      Solo in fase di Offerta e solo da Backoffice deve essere possibile inserire più volte il medesimo articolo   
      ASPETTATIVA: il sistema deve permettere l'inserimento, 
      Deve presentare l'avviso ma non deve essere un errore bloccato, l'articolo duplicato una volta inserito deve essere evidenziato. 
      Al momento il sistema segnala l'errore e non consente la reimmissione (deve avvenire solo nell'inserimento web)
 ** PEND [#C] 18 - Salvataggio offerte - off. 356 cc 3120 problemi salvataggio/offerta grande :bug:replicate:
-   - Note taken on [2025-11-14 Fri 15:29] \\
+   -  [2025-11-14 Fri 15:29] \\
      Non chiaro come replicare.
-   - Note taken on [2025-11-14 Fri 10:17] \\
+   -  [2025-11-14 Fri 10:17] \\
      Quando viene premuto il tasto "salva" non procede al caricamento e successivamente ha dato l'errore
 ** TODO [#A] 19 - ordinamento per famiglia - stampe offerte non rispettano raggruppamento per famiglia CRM :word:bug:segnalazione:
-   - Note taken on [2025-11-14 Fri 16:14] \\
+   -  [2025-11-14 Fri 16:14] \\
      Verificare segnalazione: SD-49572
-   - Note taken on [2025-11-14 Fri 10:17] \\
+   -  [2025-11-14 Fri 10:17] \\
      è stato modificato il template, utilizza una vecchia versione.
      Se possibile, riepire eventuali spazi vuoti
 ** TODO [#B] 20 - visibilità articoli acquistati - evidenziare articoli acquistati anche senza listino :evo:visual:
-   - Note taken on [2025-11-14 Fri 10:40] \\
+   -  [2025-11-14 Fri 10:40] \\
      -Gli articoli precedentemente acquistati (non ordinati il sistema deve leggere nell’anagrafica articolo acquistati) 
      anche senza essere nel listino devo essere evidenziati 
-   - Note taken on [2025-11-14 Fri 10:18] \\
+   -  [2025-11-14 Fri 10:18] \\
      All'interno delle offerte è necessario avere il campo "articolo acquistato" collegato.
      Da evidenziare con un colore la riga.
      Range temporale: Acquistato negli ultimi  2 anni
-** TODO [#B] 21 -  stampa offerta - indicare “IN COMODATO” se flag attivo :word:offerte:bug:
-   - Note taken on [2025-11-14 Fri 10:18] \\
+** NEXT [#B] 21 -  stampa offerta - indicare “IN COMODATO” se flag attivo :word:offerte:bug:
+   -  [2025-11-17 Mon 16:13] \\
+     A detta del cliente il template é "tornata alla versione precedente" anche se
+     non mi risulta. Verifica il comporatmento
+   -  [2025-11-14 Fri 10:18] \\
      Da aggiornare il template.
 ** TODO [#B] 22 - stampa offerta word/pdf - aggiornare modello caratteri :evo:word:
-   - Note taken on [2025-11-14 Fri 10:41] \\
+   -  [2025-11-14 Fri 10:41] \\
      Mail 06/09/2025
      - [ ] Capisici a chi é stata inviata questa e-mail
 ** PEND [#B] 23 - visualizzazione schermata - migliorare leggibilità prezzi (es. 70000 → 70.000,00) :offerte:bug:visual:
-   - Note taken on [2025-11-17 Mon 14:17] \\
+   -  [2025-11-17 Mon 14:17] \\
      Per come sono fatti gli input sto avendo problemi a creare il format in tempo reale. 
      Essendo utilizzato massivamente nel progetto in questo formato ho paura di rompere altri pezzi dell'applicativo.
      In stand-by.
    Migliorare la leggibilità dei campi editabili, esempio prezzi 70000:  scriverlo 70.000,00 (es off000330 p00016778)
-   - Note taken on [2025-11-14 Fri 10:18] \\
+   -  [2025-11-14 Fri 10:18] \\
      Nella schermata dell'ordine è corretto, in offerta no
 ** DONE [#B] 24 - visualizzazione prezzo acquisto - evidenziare in rosso articoli con prezzo Acq. 0,00 :offerte:evo:visual:
    CLOSED: [2025-11-17 Mon 12:10]
-   - Note taken on [2025-11-17 Mon 12:10] \\
+   -  [2025-11-17 Mon 12:10] \\
      Implementata modifica solo su offerte "fase controllo" come da excel.
      commit: b714e616
      Evidenziare con cella rossa gli articolo prezzo Acq. 0,00€ (es off000330 p00016778)
-** TODO [#C] 25 - visualizzazione schermata - riquadro numero offerta colorato in base a stato :evo:visual:
+** PEND [#C] 25 - visualizzazione schermata - riquadro numero offerta colorato in base a stato :evo:visual:francesca:
+   -  [2025-11-17 Mon 16:23] \\
+     Ho bisogno del riferimento dei file dei colori e la richiesta.
 ** TODO [#B] 26 - Ricerca offerte - preimpostare stato “Da autorizzare” :offerte:evo:
-   - Note taken on [2025-11-14 Fri 10:18] \\
+   -  [2025-11-14 Fri 10:18] \\
      Come avviene sugli ordini
 ** DONE [#B] 29 - visualizzazione schermata - aggiungere simbolo % su sconto :bug:visual:offerte:
    CLOSED: [2025-11-17 Mon 14:05]
    In inserimento offerta manca simbolo % su sconto
-** DONE [#A] 30 - e-mail - invio notifiche nuova offerta a offerte@deterchimica.it :mail:offerte:
-   CLOSED: [2025-11-17 Mon 14:37]
-   - Note taken on [2025-11-17 Mon 14:36] \\
-     duplicato punto 54
-   - Note taken on [2025-11-14 Fri 10:18] \\
-     Ricevere una email già presente - da riattivare.
-     Necessario per ordini, offerte e interventi
-** TODO [#B] 31 - ordinamento Articoli in ordine mobile→web - ordinamento alfanumerico, numerici prima :ordini:evo:visual:
-   - Note taken on [2025-11-14 Fri 10:18] \\
-     ESIGENZA DIVERSA RISPETTO ALLE OFFERTE
+** PEND [#B] 31 - ordinamento Articoli in ordine mobile→web - ordinamento alfanumerico, numerici prima :ordini:evo:visual:francesca:
+   -  [2025-11-17 Mon 16:15] \\
+     Questa richiesta va in diretto conflitto con richiesta 71, l'ordinamento si basa
+     sulla data di inserimento con numero riga assegnata.
+     Non posso inserire l'articolo sempre in fondo se l'esigenza é l'ordinamento
+     alphanumerico.
+   -  [2025-11-14 Fri 10:18] \\
+     ESIGENZA DIVERSA RISPETTO ALLE OFFERTE (sd-48670)
+     Buongiorno, 
+     Nella sezione WEB, solo per Ordini, nella schermata di riepilogo e modifica ordine abbiamo necessità che gli ordini appaiono in ordine alfa-numerico.
+     In caso di codici solo numerici devono apparire prima degli alfanumerici, il medesimo ordinamento dovrebbe essere poi mantenuto nell'invio in Ahr. 
+     Es. in allegato: articolo HP9042 quello a prezzo pieno è in alto mentre quello in sconto merce è finito in fondo .  
+
+     Per le offerte invece l'ordinamento deve essere mantenuto quello di inserimento.
 ** TODO [#B] 32 - Bug sostituzione articolo ordine - prezzo personalizzato non mantenuto :ordini:evo:
-   - Note taken on [2025-11-14 Fri 10:18] \\
+   -  [2025-11-14 Fri 10:18] \\
      Nota di Novigo sul file 2025_06_20: 
      Il comportamento rispecchia la logica implementata:  originariamente quando si cambiava l’articolo venivano resettati tutti i dati modificabili (sconti, etc). 
      Tramite implementazione richiesta abbiamo modificato per mantenere i valori inseriti quando si cambia articolo, e di conseguenza verrà calcolato a priori sul listino master. 
      Se, si vuole usare il personalizzato è sufficiente resettare lo sconto a 0. Modifica evolutiva - da valutare post stabilizzazione versione in prod.
-** TODO [#C] 33 - difficoltà inserimento ordine mobile - duplicati e articolo vuoto impossibile da eliminare :bug:mobile:ordini:
-   - Note taken on [2025-11-14 Fri 10:19] \\
+** TODO [#C] 33 - difficoltà inserimento ordine mobile - duplicati e articolo vuoto impossibile da eliminare :bug:mobile:ordini:riprodurre:
+   -  [2025-11-14 Fri 10:19] \\
      DA RIPRODURRE 
 ** PEND [#B] 34 - causali prodotti acquistati - aggiungere documento DTCR con prezzo 0 o flag SM :sync:francesca:
-   - Note taken on [2025-11-14 Fri 10:55] \\
+   -  [2025-11-14 Fri 10:55] \\
      Il problema di fatto sembra non essere quello segnalato ma c'entra con Daniele,
      conferma con Francesca e Daniele l'aggiornamento di questi dati.
      
      - [ ] Conferma con Francesca l'aggiornamento di Daniele
-   - Note taken on [2025-11-14 Fri 10:19] \\
+   -  [2025-11-14 Fri 10:19] \\
      Verificare se DTCR dovesse entrare nei prodotti con Sabrina e Softwer2000, Daniele dice che compare tutto quello che va a finire anche nel prospetto del venduto. Dtcr può entrare nel prospetto del venduto
      
      Esigenza: l'agente deve riuscire a recuperare quegli articoli --- il cliente ha un canone - nel corso del mese acquista articoli che vengono inseriti come articoli in sconto merce.
@@ -140,13 +134,10 @@
      
      L'agente deve vedere i prodotti già acquistati 
      DA COMUNICARE A DANIELE DI AGGIUNGERE LA LISTA DI QUESTI ARTICOLI NEI DATI -- Il campo non è necessario.
-** TODO [#B] 35 - bug rilettura ordine evaso - ordine 19714 risulta rosso ma evaso in AHR :evasi:bug:sync:
-   - Note taken on [2025-11-14 Fri 10:19] \\
-     Da comunicare a Daniele che abbiamo necessità di conservare sia ID Novigo che data di aggiornamento (riferimento per la sincronizzazione)
 ** DONE [#C] 36 - Maggiore visibilità ricarichi - verde sopra 34%, rosso da 33.99% in giù :ordini:visual:
-   - Note taken on [2025-11-17 Mon 11:54] \\
+   -  [2025-11-17 Mon 11:54] \\
      Commit: b7f97483
-   - Note taken on [2025-11-14 Fri 12:11] \\
+   -  [2025-11-14 Fri 12:11] \\
      Implementazione é stata eseguita soltanto in "ORDINI FASE CONTROLLO (modifica
      rapida)", come richiesto.
      La modifica é presente sia in visualizzazione che in modifica.
@@ -154,12 +145,13 @@
      Le logiche condizionali di questo tipo possono presentare problemi. 
      Anche se i colori sono utili, non esiste un modo per configurare questa condizione autonomamente. 
      Una modifica lato Novigo sarà necessaria.
-** NEXT [#A] 37 - articoli prezzo personalizzato - evidenziare errore solo su ricarico < 33.9% :ordini:visual:
-   - Note taken on [2025-11-14 Fri 12:24] \\
+** DONE [#A] 37 - articoli prezzo personalizzato - evidenziare errore solo su ricarico < 33.9% :ordini:visual:
+   CLOSED: [2025-11-17 Mon 16:06]
+   -  [2025-11-14 Fri 12:24] \\
      In caso di ordine con articoli con prezzo personalizzato evidenziare come 
      errore rosso presentare sulle celle solo ricarico dal 33.9% in giù, non lo sconto
 ** PEND [#B] 38 - articoli prezzo personalizzato - nascondere messaggio “Sconto medio” :ordini:visual:francesca:
-   - Note taken on [2025-11-17 Mon 15:26] \\
+   -  [2025-11-17 Mon 15:26] \\
      Il calcolo dello sconto medio viene eseguito sulla somma media degli sconti di
      tutti gli articoli. Non avrebbe senso rimuovere alcuni di questi perché poi non
      sarebbe di fatto un calcolo sullo sconto medio.
@@ -171,144 +163,119 @@
      
      Inoltre ci potrebbero essere casi dove si vuole includere la riga all'interno
      del calcolo e questa modifica creerebbe ulteriori complicazioni.
-   - Note taken on [2025-11-14 Fri 12:19] \\
+   -  [2025-11-14 Fri 12:19] \\
      In caso di ordine con articoli con prezzo personalizzato  
      Non renere visibile il messaggio di Sconto medio nel riquadro a sinistra tra le note degli errori
 ** DONE [#A] 39 - prezzi con sconto - evidenziare errori su sconto e ricarico :ordini:visual:evo:
    CLOSED: [2025-11-14 Fri 15:12]
-   - Note taken on [2025-11-14 Fri 15:12] \\
+   -  [2025-11-14 Fri 15:12] \\
      Logiche di errore inserite SOLO in Ordini fase controllo come definito in Excel.
-   - Note taken on [2025-11-14 Fri 10:59] \\
+   -  [2025-11-14 Fri 10:59] \\
      Per prezzi con sconto sia visibile in fattura che non visibili in fattura sottolineare errore 
      di cella sia su sconto (rosso dal 30.99% in su) che ricarico (rosso da 33.99% in giù)
-** TODO [#B] 40 - salvataggio ordine - modificare “informazioni aggiuntive” anche senza modifica avanzata :ordini:evo:visual:
-   - Note taken on [2025-11-14 Fri 10:19] \\
+** NEXT [#B] 40 - salvataggio ordine - modificare “informazioni aggiuntive” anche senza modifica avanzata :ordini:evo:visual:
+   -  [2025-11-14 Fri 10:19] \\
      Da verificare - sono modalità di visualizzazione separate. Possibile lasciare tutti i campi in modfica
 ** DONE [#A] 41 - etichette colonna - SM: rendere “SI” in grassetto; stessa cosa per comodato :ordini:visual:evo:
    CLOSED: [2025-11-14 Fri 14:07]
-   - Note taken on [2025-11-14 Fri 14:07] \\
+   -  [2025-11-14 Fri 14:07] \\
      commit: ff7a6d4a
-   - Note taken on [2025-11-14 Fri 10:19] \\
+   -  [2025-11-14 Fri 10:19] \\
      Colorato o grassetto
 ** PEND [#A] 42 - etichette colonna - rinominare “Sconto” in “Scont. Medio” :ordini:visual:francesca:
-   - Note taken on [2025-11-14 Fri 11:52] \\
+   -  [2025-11-14 Fri 11:52] \\
      Per come la vedo io se il tema era risparmiare le colonne questo va in chiaro
      contrasto con le altre richieste fatte.
 
      Inoltre non mi é chiaro il senso di definire 
      Scont. Medio quando non é una media di sconti ma é piatto.
 ** TODO [#A] 43 - visibilità prezzi - inviare ad AHR solo due decimali  :ordini:
-   - Note taken on [2025-11-14 Fri 10:19] \\
+   -  [2025-11-14 Fri 10:19] \\
      DA VERIFICARE - potrebbe creare problematiche di calcolo
 ** DONE [#A] 44 - etichette colonna - nascondere “Sc.Max” se non valorizzata :ordini:visual:evo:
    CLOSED: [2025-11-14 Fri 14:11]
-   - Note taken on [2025-11-14 Fri 14:10] \\
+   -  [2025-11-14 Fri 14:10] \\
      commit: 6f840c7e
-   - Note taken on [2025-11-14 Fri 11:00] \\
+   -  [2025-11-14 Fri 11:00] \\
      Con ordine aperto nascondere per gli utenti la colonna Sc.Max che al momento non è valorizzata.
-   - Note taken on [2025-11-14 Fri 10:19] \\
+   -  [2025-11-14 Fri 10:19] \\
      Spostare in fondo alla tabella
-** TODO [#B] 45 - barra info - lasciare “Informazioni aggiuntive” sempre aperta :ordini:evo:visual:
-   - Note taken on [2025-11-14 Fri 11:01] \\
+** NEXT [#B] 45 - barra info - lasciare “Informazioni aggiuntive” sempre aperta :ordini:evo:visual:
+   -  [2025-11-14 Fri 11:01] \\
      Lasciare barra “Informazione aggiuntive” all’interno dell’ordine sempre aperta
-   - Note taken on [2025-11-14 Fri 10:19] \\
+   -  [2025-11-14 Fri 10:19] \\
      Nell'ordine Mobile c'è un campo "info aggiuntive" da lasciare semrpe espanso, rimuovere la compressione
-** DONE [#A] 46 - Mail conferma ordine - riattivare invio mail agente da mobile :mail:ordini:
-   CLOSED: [2025-11-17 Mon 14:35]
-   - Note taken on [2025-11-17 Mon 14:35] \\
-     Duplicato del punto 54.
-   - Note taken on [2025-11-14 Fri 10:20] \\
-     RIATTIVARE  MAIL
 ** DONE [#C] 47 - salvataggio nota - memorizzare nota senza premere salva
-   - Note taken on [2025-11-17 Mon 15:36] \\
+   -  [2025-11-17 Mon 15:36] \\
      Come comunicato durante l'incontro di settimana scorsa, questo comportamento non
      é possibile per come funziona la logica di salvataggio ordine/offerte. Il numero
      viene attribuito al momento del salvataggio perché se no ogni singola offerta
      non salvata va ad aggiungersi al conteggio totale degli ordini/offerte.
 ** DONE [#C] 48 - comandi da tastiera - cursore ritorna a primo campo dopo inserisci :evo:
    CLOSED: [2025-11-14 Fri 11:03]
-   - Note taken on [2025-11-14 Fri 10:20] \\
+   -  [2025-11-14 Fri 10:20] \\
      Il movimento è gestito da browser - Risulta complesso implementare una logica custom per il movimento
      è già possibile indietreggiare premendo Shift+TAB 2 volte
-** TODO [#B] 49 - comandi da tastiera - rendere più visibile tasto “Inserisci” :evo:visual:ordini:offerte:
+** NEXT [#B] 49 - comandi da tastiera - rendere più visibile tasto “Inserisci” :evo:visual:ordini:offerte:
 ** TODO [#A] 50 - Rilettura personalizzato su ordine - aggiornare prezzi personalizzati con “Aggiorna ordine” :ordini:evo:
-   - Note taken on [2025-11-14 Fri 10:20] \\
+   -  [2025-11-14 Fri 10:20] \\
      Aggiornare solo gli ordini non approvati
-** TODO [#B] 51 - visualizzazione schermata - eliminare spazio grigio per allargare colonne :evo:visual:
+** NEXT [#B] 51 - visualizzazione schermata - eliminare spazio grigio per allargare colonne :evo:visual:
 ** DONE [#A] 52 - dcz - campo descrittivo non editabile per descrizione dcz :ordini:visual:evo:
    CLOSED: [2025-11-14 Fri 13:52]
-   - Note taken on [2025-11-14 Fri 10:20] \\
+   -  [2025-11-14 Fri 10:20] \\
      Solo negli ordini!!! - Disabilitare o rimuovere. (serve solo per le offerte)
 ** TODO [#C] 53 - visibilità data evasione completa - mostrare in mobile :mobile:evo:visual:
-   - Note taken on [2025-11-14 Fri 11:05] \\
+   -  [2025-11-14 Fri 11:05] \\
      - [ ] Da delegare a Zecchetti
      
-   - Note taken on [2025-11-14 Fri 10:20] \\
+   -  [2025-11-14 Fri 10:20] \\
      Aggiungere la data di evasione nell'elenco degli ordini inevasi - 
      è importante individuare l'informazione dell'evasione dell'ordine.
      Aggiungere la prima data di evasione disponibile nell'elenco degli ordini lato mobile app
-** TODO [#A] 54 - Mail conferma ordine/offerta - riattivare invio all’agente proprietario :mail:ordini:offerte:evo:
-   - Note taken on [2025-11-17 Mon 14:31] \\
-     Guardando i ticket (sd-19721 | sd-22360) e codice questa non é un implementazione che é mai stata
-     eseguita sembrerebbe, quindi non é una banale ri-attivazione ma una
-     implementazione.
-     
-     Lo stesso vale per punto 46.
-   - Note taken on [2025-11-14 Fri 10:20] \\
-     vecchie richieste sospeseper priorità ordini
 ** DONE [#C] 55 - lettura e caricamento dati - errori nei calcoli nella sezione report
    CLOSED: [2025-11-17 Mon 15:38]
-   - Note taken on [2025-11-14 Fri 15:30] \\
+   -  [2025-11-14 Fri 15:30] \\
      Non chiaro verificare se c'é SD collegato
 ** TODO [#C] 56 - filtro ricerca interventi - aggiungere filtro “Stato di intervento” :evo:filter:
-** TODO [#C] 57 - visualizzazione schermata - aumentare elementi per pagina a 50.000 :evo:visual:
-   - Note taken on [2025-11-14 Fri 10:20] \\
+** TODO [#C] 57 - visualizzazione schermata - aumentare elementi per pagina a 50.000 :evo:visual:interventi:
+   -  [2025-11-14 Fri 10:20] \\
      NOV - Potrebbe rallentare l'elaborazione per mostrare i risultati.
 ** PEND [#C] 58 - secondo tecnico intervento - aggiungere possibilità gestione doppio tecnico :evo:
-   - Note taken on [2025-11-17 Mon 15:39] \\
+   -  [2025-11-17 Mon 15:39] \\
      Questa gestione é più complicata del previsto, da valutare con cliente.
-** PEND [#C] 59 - Mobile Zorzi - duplicazione mail su nota NOT904749 :mail:bug:nota:replicate:
-   - Note taken on [2025-11-14 Fri 15:34] \\
-     Da verificare se c'é SD
 ** TODO [#B] 60 - Gruppo Articoli - mantenere solo 7 gruppi, possibilità multi-gruppo se semplice :bug:articoli:
-   - Note taken on [2025-11-14 Fri 11:09] \\
+   -  [2025-11-14 Fri 11:09] \\
      A noi ne bastano 7 gruppi e non abbiamo bisogno di tenerli manutentarli o aggiungerne altri nel prossimo futuro Servirebbe anche di poter associare più gruppi ad un solo articoli 
      (ma non è prioritario ora) 
      Questa richiesta te la faccio solo se non richiede particolari modifiche e se non richiede troppo tempo, 
      Se diventa una modica lunga la spostiamo in coda al resto.
      I gruppi sono questi:
      1- Ecolabel,2- CAM, 3- Compostabile,4- 750ml, 5- Gruppo 1, 6- Gruppo 2, 7- Gruppo 3. Servirebbe anche di poter associare più gruppi ad un solo articoli (ma non è prioritario ora)
-   - Note taken on [2025-11-14 Fri 10:20] \\
+   -  [2025-11-14 Fri 10:20] \\
      Rinominare i Gruppi
-** TODO [#C] 61 - Bug richieste duplicate - doppia nota inviata su vari clienti :verifica:bug:
-** TODO [#C] 62 - bug doppia nota - duplicazioni sporadiche, inclusa doppia mail :nota:bug:
-** TODO [#C] 63 - triplicazione intervento - tripla nota inviata (caso cc10904-00) :nota:bug:
-** TODO [#C] 64 - richiesta indirizzo in nota semplice - precompilare mail agente in note semplici :nota:evo:
-   - Note taken on [2025-11-14 Fri 10:20] \\
-     In "Nota semplice" inserire l'indirizzo dell'agente collegato
-** TODO [#C] 65 - errore rosso duplicazione mail/nota - ancora segnalazioni su duplicazioni :nota:bug:
-** TODO [#B] 67 - lettura personalizzato offerta-ordine - personalizzati non letti su cc 3218-00 off. 326-2025 :bug:ordini:offerte:
+** TODO [#B] 67 - lettura personalizzato offerta-ordine - personalizzati non letti su cc 3218-00 off. 326-2025 :bug:ordini:offerte:verifica:
 ** PEND [#C] 68 - Doppia attribuzione numero d'ordine                :replicate:
-   - Note taken on [2025-11-14 Fri 15:35] \\
+   -  [2025-11-14 Fri 15:35] \\
      Verifca se c'é ticket associato
-   - Note taken on [2025-11-14 Fri 10:20] \\
+   -  [2025-11-14 Fri 10:20] \\
      NOV - Ticket in attesa di segnalazione analizzabile
 ** DONE [#C] 69 - Sincronizzazione dati
    CLOSED: [2025-11-17 Mon 15:41]
-   - Note taken on [2025-11-17 Mon 15:40] \\
+   -  [2025-11-17 Mon 15:40] \\
      Duplicato di 34
 ** TODO [#B] 70 - Stampa Offerta - modificare carattere descrizione prodotto in PDF/Word :word:offerta:evo:visual:
 ** PEND [#A] 71 - Inserimento nuovo articolo - inserimento non in fondo; coerente con ordine esistente :ordini:bug:replicate:
-   - Note taken on [2025-11-17 Mon 14:38] \\
+   -  [2025-11-17 Mon 14:38] \\
      Tentata la replica del bug senza successo, sarà richiesto ad A.Bianchini di
      eseguire test più approfonditi.
      Se non siamo in grado di replicare il comportamento non sono nemmeno in grado di
      risolverlo.
-   - Note taken on [2025-11-14 Fri 11:14] \\
+   -  [2025-11-14 Fri 11:14] \\
      Inserimento nuovo articolo. Inserito non in fondo. È necessario che venga inserito sempre di seguito agli altri.
      È avvenuto quando è stata modificata un'offerta in giorni successivi. La modifica effettuata è stata: inserimento di articolo (dettaglio offerta)
-** TODO [#B] 72 - descrizione articolo - inserire limite massimo caratteri lato CRM :ordini:offerte:evo:
-   - Note taken on [2025-11-14 Fri 12:17] \\
+** NEXT [#B] 72 - descrizione articolo - inserire limite massimo caratteri lato CRM :ordini:offerte:evo:
+   -  [2025-11-14 Fri 12:17] \\
      Mail Jamiro ->
      Giusto una nota di servizio. 
      
@@ -317,21 +284,21 @@
      
      Un saluto.
      Jamiro
-   - Note taken on [2025-11-14 Fri 12:15] \\
+   -  [2025-11-14 Fri 12:15] \\
      CODICE ARTICOLO: 20 CARATTERI
      DESCRITTIVO ARTICOLO 40 CARATTERI
      
-   - Note taken on [2025-11-14 Fri 11:14] \\
+   -  [2025-11-14 Fri 11:14] \\
      Inserimento Ordini/Offerte: il campo descrizione del'articolo ha un limite di caratteri lato ad hoc.
      Valutare di inserire un limite massimo per mostrare le informazioni nel campo "descrizione"
 ** DONE [#A] 73 - Tabelle - intestazione fissa durante lo scorrimento :ordini:visual:evo:
    CLOSED: [2025-11-14 Fri 14:34]
-   - Note taken on [2025-11-14 Fri 14:13] \\
+   -  [2025-11-14 Fri 14:13] \\
      Confermo che esite nel dettaglio ordini -> position: "sticky"
-   - Note taken on [2025-11-14 Fri 11:14] \\
+   -  [2025-11-14 Fri 11:14] \\
      Appartentemente questa funzionalità esiste su altre parti.
 ** PEND [#A] 74 - Ordini del lunedì - sostituite entrambe le date → correggere logica :ordini:sync:bug:francesca:
-   - Note taken on [2025-11-17 Mon 14:54] \\
+   -  [2025-11-17 Mon 14:54] \\
      Durante l'incontro, ci è stato comunicato che, prima dell'aggiornamento della 
      sincronizzazione sugli ordini con approvazione differita, "aggiorniamo entrambe le date". 
 
@@ -347,8 +314,88 @@
      
     - deterchimica-be/module/Sale/src/Listener/OrderListener.php 339
 
-   - Note taken on [2025-11-14 Fri 11:15] \\
+   -  [2025-11-14 Fri 11:15] \\
      Apparentemente la sistemazione degli "ordini del lunedi" ha anche a che fare con
      la date, mi dicono che esistono due campi diversi sulla testata dell'ordine che
      determinano la data inserimento dell'ordine.
      Provo a guardarci e in caso verifico con Francesca.
+
+** TODO [#A] GROUP: "Riattivazione" Email conferma ordine e offerte.
+*** 30 - e-mail - invio notifiche nuova offerta a offerte@deterchimica.it :mail:offerte:
+    -  [2025-11-17 Mon 14:36] \\
+      duplicato punto 54
+    -  [2025-11-14 Fri 10:18] \\
+      Ricevere una email già presente - da riattivare.
+      Necessario per ordini, offerte e interventi
+ 
+*** 46 - Mail conferma ordine - riattivare invio mail agente da mobile :mail:ordini:
+    -  [2025-11-17 Mon 14:35] \\
+      Duplicato del punto 54.
+    -  [2025-11-14 Fri 10:20] \\
+      RIATTIVARE  MAIL
+*** 54 - Mail conferma ordine/offerta - riattivare invio all’agente proprietario :mail:ordini:offerte:evo:
+  -  [2025-11-17 Mon 14:31] \\
+    Guardando i ticket (sd-19721 | sd-22360) e codice questa non é un implementazione che é mai stata
+    eseguita sembrerebbe, quindi non é una banale ri-attivazione ma una
+    implementazione.
+    
+    Lo stesso vale per punto 46.
+  -  [2025-11-14 Fri 10:20] \\
+    vecchie richieste sospeseper priorità ordini
+
+** TODO [#C] GROUP: Sync fatture
+*** 11 - rilettura fatture - cliente 8252 Fondazione Serlini non vede ddt/fatture post 15/07/2025 :sync:fatture:bug:
+  -  [2025-11-17 Mon 16:10] \\
+    Da quanto descritto nei ticket sembra che ci sia una differenza di visibilità
+    tra le fatture web e mobile. 
+    Non mi torna dal momento che i dati dovrebbero essere gli stessi da entrambe le
+    parti. 
+    Da verificare.
+  -  [2025-11-14 Fri 10:16] \\
+    NOV - Rilettura SYNC Fatture (sd-45279)
+  -  [2025-11-17 Mon 16:09] \\
+    Francesca:
+    Buongiorno Andrea,  
+    in questo momento non sono ancora tutti, in mobile mancano i ddt 6746- 7066 - 7191 -7248 dei primi di agosto  
+     
+    e per la fattura 9365 sia in web che in mobile le righe non compaiono, la fattura comprende i ddt 5935 visibileil 6521 visibile,il 6746 non visibileil 6798 non visibileil 7066 non visibileil 7191 non visibile
+*** 12 - lettura fatture web-mobile - cc 10948 Cotti Piccinelli mancano fatture varie :bug:sync:fatture:
+   -  [2025-11-14 Fri 10:16] \\
+     NOV - Rilettura SYNC Fatture (sd-46207)
+
+** TODO [#C] GROUP: Ordini Evasi
+*** 13 - lettura ordini evasi caso con dcz - problema lettura evasioni ordini 6216/6215 (dcz) :evasi:sync:bug:
+   -  [2025-11-14 Fri 15:39] \\
+     Secondo francesca ci sono ordini anche lato nostro che non vengono evasi
+     correttamente. Da verificare
+   -  [2025-11-14 Fri 10:16] \\
+     NOV - i casi segnalati sono stati modificati post sincronizzazione. 
+     Se moificati a posteriori, non risincronizziamo nuovamente. Se necessario, richiesto supporto AHR e consideata EVOLUTIVA
+
+*** 14 - lettura ordini evasi - ordini da crm nuovo risultano da evadere anche se già evasi :evasi:ordini:sync:bug:
+  Buongiorno, 
+    ci siamo accorti che sugli ordini inviati dal crm nuovo il sistema fatica a rileggere le evasioni sia in web che in mobile. Vi metto esempi vari, ma tutti con lo stesso esito:   
+    Esempi 1: cc 8252 Fondazione Serlini ordine 16548 18/09/2025 il sistema li presenta ancora da evadere mentre è già stato evaso con ddt. ord 15867-ord 17003
+*** 35 - bug rilettura ordine evaso - ordine 19714 risulta rosso ma evaso in AHR :evasi:bug:sync:
+   -  [2025-11-14 Fri 10:19] \\
+     Da comunicare a Daniele che abbiamo necessità di conservare sia ID Novigo che data di aggiornamento (SD-49466)
+     Buongiorno,
+      vi chiedo un controllo sull'ordine 19714 del 06/11/2023 del cc 2183 LEONE ANTICA TRATTORIA DI MACCARINELLI IMERIA 
+      l'ordine appare rosso e in evaso sia nel web che in mobile, in realtà da ahr l'ordine risulta evaso con un ddt 9605 del 13/11/2024.
+
+** TODO [#C] GROUP: Duplicazione Nota + Email generate
+*** 59 - Mobile Zorzi - duplicazione mail su nota NOT904749 :mail:bug:nota:replicate:
+  -  [2025-11-14 Fri 15:34] \\
+    Da verificare se c'é SD
+*** 61 - Bug richieste duplicate - doppia nota inviata su vari clienti :verifica:bug:
+  - in merito ai ticket aperti sulla doppia nota inviata, abbiamo la segnalazione dell'errore 
+      che viene mostrata all'agente al momento dell'invio da Mobile, come ci avete richiesto.
+
+  Nello specifico l'errore si è presentato sul cliente: 0003571-000 
+  Nel web vediamo: TEC004636 e TEC004637 (sd-36997)
+*** 62 - bug doppia nota - duplicazioni sporadiche, inclusa doppia mail :nota:bug:
+*** 63 - triplicazione intervento - tripla nota inviata (caso cc10904-00) :nota:bug:
+*** 64 - richiesta indirizzo in nota semplice - precompilare mail agente in note semplici :nota:evo:
+  -  [2025-11-14 Fri 10:20] \\
+    In "Nota semplice" inserire l'indirizzo dell'agente collegato
+*** 65 - errore rosso duplicazione mail/nota - ancora segnalazioni su duplicazioni :nota:bug:
