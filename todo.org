@@ -30,7 +30,7 @@
      categoria.
      
      Verificare SD-49556
-** TODO [#C] 16 - I: Errore rosso su inserimento nota - errore segnalato ma nota salvata :bug:note:
+** TODO [#C] 16 - I: Errore rosso su inserimento nota - errore segnalato ma nota salvata :bug:note:verifica:mobile:
    -  [2025-11-14 Fri 10:17] \\
      NOV - È già possibile inserire 2 articoli. 
      Non disponibile la segnalazione di errore. 
@@ -50,7 +50,7 @@
      Non chiaro come replicare.
    -  [2025-11-14 Fri 10:17] \\
      Quando viene premuto il tasto "salva" non procede al caricamento e successivamente ha dato l'errore
-** TODO [#A] 19 - ordinamento per famiglia - stampe offerte non rispettano raggruppamento per famiglia CRM :word:bug:segnalazione:
+** TODO [#A] 19 - ordinamento per famiglia - stampe offerte non rispettano raggruppamento per famiglia CRM :word:bug:segnalazione:verifica:
    -  [2025-11-14 Fri 16:14] \\
      Verificare segnalazione: SD-49572
    -  [2025-11-14 Fri 10:17] \\
@@ -64,7 +64,19 @@
      All'interno delle offerte è necessario avere il campo "articolo acquistato" collegato.
      Da evidenziare con un colore la riga.
      Range temporale: Acquistato negli ultimi  2 anni
-** NEXT [#B] 21 -  stampa offerta - indicare “IN COMODATO” se flag attivo :word:offerte:bug:
+** DONE [#B] 21 -  stampa offerta - indicare “IN COMODATO” se flag attivo :word:offerte:bug:
+   CLOSED: [2025-11-17 Mon 18:12]
+   -  [2025-11-17 Mon 18:10] \\
+     Per quanto mi ricordassi che questa implementazione ci fosse non ho trovato
+     nulla all'interno dei commit. 
+     In ogni caso ho implementato la funzionalità sia per sconto merce che per
+     comodato. (commit: dd89ac2a)
+   -  [2025-11-17 Mon 18:08] \\
+     Ho verificato per quanto riguarda i timori di aver avuto una regression sulle
+     stampe e confermo che la pipeline delle stampe é rimasta identica. 
+     
+     L'implementazione dei riquadri sulle immagini é stata sviluppata da Samuele
+     Luglio 2024 (commit: 82dc0d8f).
    -  [2025-11-17 Mon 16:13] \\
      A detta del cliente il template é "tornata alla versione precedente" anche se
      non mi risulta. Verifica il comporatmento
@@ -88,7 +100,15 @@
      Implementata modifica solo su offerte "fase controllo" come da excel.
      commit: b714e616
      Evidenziare con cella rossa gli articolo prezzo Acq. 0,00€ (es off000330 p00016778)
-** PEND [#C] 25 - visualizzazione schermata - riquadro numero offerta colorato in base a stato :evo:visual:francesca:
+** TODO [#C] 25 - visualizzazione schermata - riquadro numero offerta colorato in base a stato :evo:visual:francesca:
+   -  [2025-11-18 Tue 09:48] \\
+     Il riquadro numero offerta colorato oltre che a essere brutto puo andare in
+     conflitto con altre logiche di colori già presenti sulla riga.
+     
+     I colori sono sempre problematici perché dal momento rappresentare stati
+     complessi risulta sempre difficile.
+     
+     La proposta é al massimo di ripristinare il ribbon come in anagrafica clienti.
    -  [2025-11-17 Mon 16:23] \\
      Ho bisogno del riferimento dei file dei colori e la richiesta.
 ** TODO [#B] 26 - Ricerca offerte - preimpostare stato “Da autorizzare” :offerte:evo:
@@ -117,7 +137,7 @@
      Il comportamento rispecchia la logica implementata:  originariamente quando si cambiava l’articolo venivano resettati tutti i dati modificabili (sconti, etc). 
      Tramite implementazione richiesta abbiamo modificato per mantenere i valori inseriti quando si cambia articolo, e di conseguenza verrà calcolato a priori sul listino master. 
      Se, si vuole usare il personalizzato è sufficiente resettare lo sconto a 0. Modifica evolutiva - da valutare post stabilizzazione versione in prod.
-** TODO [#C] 33 - difficoltà inserimento ordine mobile - duplicati e articolo vuoto impossibile da eliminare :bug:mobile:ordini:riprodurre:
+** TODO [#C] 33 - difficoltà inserimento ordine mobile - duplicati e articolo vuoto impossibile da eliminare :bug:mobile:ordini:verifica:
    -  [2025-11-14 Fri 10:19] \\
      DA RIPRODURRE 
 ** PEND [#B] 34 - causali prodotti acquistati - aggiungere documento DTCR con prezzo 0 o flag SM :sync:francesca:
@@ -173,9 +193,17 @@
    -  [2025-11-14 Fri 10:59] \\
      Per prezzi con sconto sia visibile in fattura che non visibili in fattura sottolineare errore 
      di cella sia su sconto (rosso dal 30.99% in su) che ricarico (rosso da 33.99% in giù)
-** NEXT [#B] 40 - salvataggio ordine - modificare “informazioni aggiuntive” anche senza modifica avanzata :ordini:evo:visual:
+** TODO [#B] 40 - salvataggio ordine - modificare “informazioni aggiuntive” anche senza modifica avanzata :ordini:evo:visual:
+   -  [2025-11-18 Tue 10:11] \\
+     Questa vista era stata aggiunta a posteriori, ma essendo che inizialmente é
+     stato richiesto di avere questo tab in sola visualizzazione, l'aggiornamento
+     viene fatto sulle righe d'ordine e non sulla testata.
+     
+     Anche questa "semplice" modifica implica grosse modifiche lato nostro, per ora
+     in stand-by.
    -  [2025-11-14 Fri 10:19] \\
-     Da verificare - sono modalità di visualizzazione separate. Possibile lasciare tutti i campi in modfica
+     Da verificare - sono modalità di visualizzazione separate. 
+     Possibile lasciare tutti i campi in modfica?
 ** DONE [#A] 41 - etichette colonna - SM: rendere “SI” in grassetto; stessa cosa per comodato :ordini:visual:evo:
    CLOSED: [2025-11-14 Fri 14:07]
    -  [2025-11-14 Fri 14:07] \\
@@ -189,7 +217,8 @@
 
      Inoltre non mi é chiaro il senso di definire 
      Scont. Medio quando non é una media di sconti ma é piatto.
-** TODO [#A] 43 - visibilità prezzi - inviare ad AHR solo due decimali  :ordini:
+** DONE [#A] 43 - visibilità prezzi - inviare ad AHR solo due decimali  :ordini:
+   CLOSED: [2025-11-18 Tue 12:24]
    -  [2025-11-14 Fri 10:19] \\
      DA VERIFICARE - potrebbe creare problematiche di calcolo
 ** DONE [#A] 44 - etichette colonna - nascondere “Sc.Max” se non valorizzata :ordini:visual:evo:
@@ -200,7 +229,7 @@
      Con ordine aperto nascondere per gli utenti la colonna Sc.Max che al momento non è valorizzata.
    -  [2025-11-14 Fri 10:19] \\
      Spostare in fondo alla tabella
-** NEXT [#B] 45 - barra info - lasciare “Informazioni aggiuntive” sempre aperta :ordini:evo:visual:
+** TODO [#B] 45 - barra info - lasciare “Informazioni aggiuntive” sempre aperta :ordini:evo:visual:mobile:zecchetti:
    -  [2025-11-14 Fri 11:01] \\
      Lasciare barra “Informazione aggiuntive” all’interno dell’ordine sempre aperta
    -  [2025-11-14 Fri 10:19] \\
@@ -216,19 +245,24 @@
    -  [2025-11-14 Fri 10:20] \\
      Il movimento è gestito da browser - Risulta complesso implementare una logica custom per il movimento
      è già possibile indietreggiare premendo Shift+TAB 2 volte
-** NEXT [#B] 49 - comandi da tastiera - rendere più visibile tasto “Inserisci” :evo:visual:ordini:offerte:
+** DONE [#B] 49 - comandi da tastiera - rendere più visibile tasto “Inserisci” :evo:visual:ordini:offerte:
+   CLOSED: [2025-11-18 Tue 10:46]
+   -  [2025-11-18 Tue 10:45] \\
+     Implementazione completata, aggiunto bordo blu congruente alle drop-down e input
+     selezionati in precedenza con il tab.
 ** TODO [#A] 50 - Rilettura personalizzato su ordine - aggiornare prezzi personalizzati con “Aggiorna ordine” :ordini:evo:
    -  [2025-11-14 Fri 10:20] \\
      Aggiornare solo gli ordini non approvati
-** NEXT [#B] 51 - visualizzazione schermata - eliminare spazio grigio per allargare colonne :evo:visual:
+** DONE [#B] 51 - visualizzazione schermata - eliminare spazio grigio per allargare colonne :evo:visual:
+   CLOSED: [2025-11-18 Tue 10:30]
+   -  [2025-11-18 Tue 10:30] \\
+     Implementazione completata sia per ordini che offerte. (commit:3c329ed2)
+   Togliere spazio grighgio a sx per poter allargarele colenne di dati
 ** DONE [#A] 52 - dcz - campo descrittivo non editabile per descrizione dcz :ordini:visual:evo:
    CLOSED: [2025-11-14 Fri 13:52]
    -  [2025-11-14 Fri 10:20] \\
      Solo negli ordini!!! - Disabilitare o rimuovere. (serve solo per le offerte)
-** TODO [#C] 53 - visibilità data evasione completa - mostrare in mobile :mobile:evo:visual:
-   -  [2025-11-14 Fri 11:05] \\
-     - [ ] Da delegare a Zecchetti
-     
+** TODO [#C] 53 - visibilità data evasione completa - mostrare in mobile :mobile:evo:visual:zecchetti:
    -  [2025-11-14 Fri 10:20] \\
      Aggiungere la data di evasione nell'elenco degli ordini inevasi - 
      è importante individuare l'informazione dell'evasione dell'ordine.
@@ -237,7 +271,7 @@
    CLOSED: [2025-11-17 Mon 15:38]
    -  [2025-11-14 Fri 15:30] \\
      Non chiaro verificare se c'é SD collegato
-** TODO [#C] 56 - filtro ricerca interventi - aggiungere filtro “Stato di intervento” :evo:filter:
+** NEXT [#B] 56 - filtro ricerca interventi - aggiungere filtro “Stato di intervento” :evo:filter:
 ** TODO [#C] 57 - visualizzazione schermata - aumentare elementi per pagina a 50.000 :evo:visual:interventi:
    -  [2025-11-14 Fri 10:20] \\
      NOV - Potrebbe rallentare l'elaborazione per mostrare i risultati.
@@ -254,7 +288,13 @@
      1- Ecolabel,2- CAM, 3- Compostabile,4- 750ml, 5- Gruppo 1, 6- Gruppo 2, 7- Gruppo 3. Servirebbe anche di poter associare più gruppi ad un solo articoli (ma non è prioritario ora)
    -  [2025-11-14 Fri 10:20] \\
      Rinominare i Gruppi
-** TODO [#B] 67 - lettura personalizzato offerta-ordine - personalizzati non letti su cc 3218-00 off. 326-2025 :bug:ordini:offerte:verifica:
+** TODO [#B] 67 - lettura personalizzato offerta-ordine - personalizzati non letti su cc 3218-00 off. 326-2025 :bug:ordini:offerte:verifica:mobile:
+   Buongiorno,  
+    segnaliamo che in web e mobile, cc 3218-00 off. 326-2025 il sistema non sta
+    presentando i prezzi da listino personalizzato. Il listino è correttamente
+    importato in crm ma i prezzi non vengono mostrati, abbiamo provato ad
+    inserire una riga d'ordine e anche nel tablet il prezzo non è visualizzato ne
+    in ordine ne in offerta allego stamp e vi chiedo di verificare.
 ** PEND [#C] 68 - Doppia attribuzione numero d'ordine                :replicate:
    -  [2025-11-14 Fri 15:35] \\
      Verifca se c'é ticket associato
@@ -274,7 +314,16 @@
    -  [2025-11-14 Fri 11:14] \\
      Inserimento nuovo articolo. Inserito non in fondo. È necessario che venga inserito sempre di seguito agli altri.
      È avvenuto quando è stata modificata un'offerta in giorni successivi. La modifica effettuata è stata: inserimento di articolo (dettaglio offerta)
-** NEXT [#B] 72 - descrizione articolo - inserire limite massimo caratteri lato CRM :ordini:offerte:evo:
+** DONE [#B] 72 - descrizione articolo - inserire limite massimo caratteri lato CRM :ordini:offerte:evo:
+   CLOSED: [2025-11-18 Tue 12:23]
+   -  [2025-11-18 Tue 12:22] \\
+     Purtroppo il massimo caratteri non é una gran metrica perché i font web non sono
+     mono-space, di conseguenza hanno larghezza differenti in base al carattere. 
+     
+     In ogni caso ho impostato lo zoom di default a 90% quindi ci dovrebbe essere più
+     spazio per tutto e dalle mie prove gli articoli si vedono.
+     Sono state fatte anche ulteriori ottimizzazioni della riga, ma chiaramente più
+     si aggiungono elementi meno spazio c'é per visualizzare testo in orizzontale.
    -  [2025-11-14 Fri 12:17] \\
      Mail Jamiro ->
      Giusto una nota di servizio. 
@@ -343,8 +392,8 @@
   -  [2025-11-14 Fri 10:20] \\
     vecchie richieste sospeseper priorità ordini
 
-** TODO [#C] GROUP: Sync fatture
-*** 11 - rilettura fatture - cliente 8252 Fondazione Serlini non vede ddt/fatture post 15/07/2025 :sync:fatture:bug:
+** TODO [#C] GROUP: Sync fatture :sync:fatture:bug:
+*** 11 - rilettura fatture - cliente 8252 Fondazione Serlini non vede ddt/fatture post 15/07/2025 
   -  [2025-11-17 Mon 16:10] \\
     Da quanto descritto nei ticket sembra che ci sia una differenza di visibilità
     tra le fatture web e mobile. 
@@ -359,12 +408,12 @@
     in questo momento non sono ancora tutti, in mobile mancano i ddt 6746- 7066 - 7191 -7248 dei primi di agosto  
      
     e per la fattura 9365 sia in web che in mobile le righe non compaiono, la fattura comprende i ddt 5935 visibileil 6521 visibile,il 6746 non visibileil 6798 non visibileil 7066 non visibileil 7191 non visibile
-*** 12 - lettura fatture web-mobile - cc 10948 Cotti Piccinelli mancano fatture varie :bug:sync:fatture:
+*** 12 - lettura fatture web-mobile - cc 10948 Cotti Piccinelli mancano fatture varie 
    -  [2025-11-14 Fri 10:16] \\
      NOV - Rilettura SYNC Fatture (sd-46207)
 
-** TODO [#C] GROUP: Ordini Evasi
-*** 13 - lettura ordini evasi caso con dcz - problema lettura evasioni ordini 6216/6215 (dcz) :evasi:sync:bug:
+** TODO [#C] GROUP: Ordini Evasi :evasi:sync:bug:
+*** 13 - lettura ordini evasi caso con dcz - problema lettura evasioni ordini 6216/6215 (dcz) 
    -  [2025-11-14 Fri 15:39] \\
      Secondo francesca ci sono ordini anche lato nostro che non vengono evasi
      correttamente. Da verificare
@@ -372,30 +421,30 @@
      NOV - i casi segnalati sono stati modificati post sincronizzazione. 
      Se moificati a posteriori, non risincronizziamo nuovamente. Se necessario, richiesto supporto AHR e consideata EVOLUTIVA
 
-*** 14 - lettura ordini evasi - ordini da crm nuovo risultano da evadere anche se già evasi :evasi:ordini:sync:bug:
+*** 14 - lettura ordini evasi - ordini da crm nuovo risultano da evadere anche se già evasi 
   Buongiorno, 
     ci siamo accorti che sugli ordini inviati dal crm nuovo il sistema fatica a rileggere le evasioni sia in web che in mobile. Vi metto esempi vari, ma tutti con lo stesso esito:   
     Esempi 1: cc 8252 Fondazione Serlini ordine 16548 18/09/2025 il sistema li presenta ancora da evadere mentre è già stato evaso con ddt. ord 15867-ord 17003
-*** 35 - bug rilettura ordine evaso - ordine 19714 risulta rosso ma evaso in AHR :evasi:bug:sync:
+*** 35 - bug rilettura ordine evaso - ordine 19714 risulta rosso ma evaso in AHR 
    -  [2025-11-14 Fri 10:19] \\
      Da comunicare a Daniele che abbiamo necessità di conservare sia ID Novigo che data di aggiornamento (SD-49466)
      Buongiorno,
       vi chiedo un controllo sull'ordine 19714 del 06/11/2023 del cc 2183 LEONE ANTICA TRATTORIA DI MACCARINELLI IMERIA 
       l'ordine appare rosso e in evaso sia nel web che in mobile, in realtà da ahr l'ordine risulta evaso con un ddt 9605 del 13/11/2024.
 
-** TODO [#C] GROUP: Duplicazione Nota + Email generate
-*** 59 - Mobile Zorzi - duplicazione mail su nota NOT904749 :mail:bug:nota:replicate:
+** TODO [#C] GROUP: Duplicazione Nota + Email generate :mail:bug:nota:replicate:
+*** 59 - Mobile Zorzi - duplicazione mail su nota NOT904749 
   -  [2025-11-14 Fri 15:34] \\
     Da verificare se c'é SD
-*** 61 - Bug richieste duplicate - doppia nota inviata su vari clienti :verifica:bug:
+*** 61 - Bug richieste duplicate - doppia nota inviata su vari clienti 
   - in merito ai ticket aperti sulla doppia nota inviata, abbiamo la segnalazione dell'errore 
       che viene mostrata all'agente al momento dell'invio da Mobile, come ci avete richiesto.
 
   Nello specifico l'errore si è presentato sul cliente: 0003571-000 
   Nel web vediamo: TEC004636 e TEC004637 (sd-36997)
-*** 62 - bug doppia nota - duplicazioni sporadiche, inclusa doppia mail :nota:bug:
-*** 63 - triplicazione intervento - tripla nota inviata (caso cc10904-00) :nota:bug:
-*** 64 - richiesta indirizzo in nota semplice - precompilare mail agente in note semplici :nota:evo:
+*** 62 - bug doppia nota - duplicazioni sporadiche, inclusa doppia mail
+*** 63 - triplicazione intervento - tripla nota inviata (caso cc10904-00)
+*** 64 - richiesta indirizzo in nota semplice - precompilare mail agente in note semplici
   -  [2025-11-14 Fri 10:20] \\
     In "Nota semplice" inserire l'indirizzo dell'agente collegato
-*** 65 - errore rosso duplicazione mail/nota - ancora segnalazioni su duplicazioni :nota:bug:
+*** 65 - errore rosso duplicazione mail/nota - ancora segnalazioni su duplicazioni 
