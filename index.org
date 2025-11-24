@@ -1,8 +1,0 @@
-* This is a title
-* This is another title
-  This feels pretty good 
-  Another line of the heading 
-** This is a demoted heading 
-   This is content of the demoted heading 
-** Another one
-   More content
