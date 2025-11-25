@@ -102,7 +102,7 @@
      ASPETTATIVA: il sistema deve permettere l'inserimento, 
      Deve presentare l'avviso ma non deve essere un errore bloccato, l'articolo duplicato una volta inserito deve essere evidenziato. 
      Al momento il sistema segnala l'errore e non consente la reimmissione (deve avvenire solo nell'inserimento web)
-*** WARN [#C] 18 - Salvataggio offerte - off. 356 cc 3120 problemi salvataggio/offerta grande :bug:replicate:
+*** TODO [#C] 18 - Salvataggio offerte - off. 356 cc 3120 problemi salvataggio/offerta grande :bug:replicate:
    -  [2025-11-14 Fri 15:29] \\
      Non chiaro come replicare.
    -  [2025-11-14 Fri 10:17] \\
@@ -141,6 +141,8 @@
      Da evidenziare con un colore la riga.
      Range temporale: Acquistato negli ultimi  2 anni
 *** DONE [#B] 21 -  stampa offerta - indicare “IN COMODATO” se flag attivo :word:offerte:bug:
+    -  [2025-11-25 Tue 10:41] \\
+      Excel non ha senso perché se sostituisco la riga si rompono le celle.
    CHIUSO: [2025-11-17 Mon 18:12]
    -  [2025-11-17 Mon 18:10] \\
      Per quanto mi ricordassi che questa implementazione ci fosse non ho trovato
@@ -158,9 +160,6 @@
      non mi risulta. Verifica il comporatmento
    -  [2025-11-14 Fri 10:18] \\
      Da aggiornare il template.
-*** TODO [#B] 22 - stampa offerta word/pdf - aggiornare modello caratteri :evo:word:
-   -  [2025-11-14 Fri 10:41] \\
-     Mail 06/09/2025
 *** WARN [#B] 23 - visualizzazione schermata - migliorare leggibilità prezzi (es. 70000 → 70.000,00) :offerte:bug:visual:
    -  [2025-11-17 Mon 14:17] \\
      Per come sono fatti gli input sto avendo problemi a creare il format in tempo reale. 
@@ -186,9 +185,6 @@
      La proposta é al massimo di ripristinare il ribbon come in anagrafica clienti.
    -  [2025-11-17 Mon 16:23] \\
      Ho bisogno del riferimento dei file dei colori e la richiesta.
-*** TODO [#B] 26 - Ricerca offerte - preimpostare stato “Da autorizzare” :offerte:evo:
-   -  [2025-11-14 Fri 10:18] \\
-     Come avviene sugli ordini
 *** DONE [#B] 29 - visualizzazione schermata - aggiungere simbolo % su sconto :bug:visual:offerte:
    CHIUSO: [2025-11-17 Mon 14:05]
    In inserimento offerta manca simbolo % su sconto
@@ -212,9 +208,13 @@
      Il comportamento rispecchia la logica implementata:  originariamente quando si cambiava l’articolo venivano resettati tutti i dati modificabili (sconti, etc). 
      Tramite implementazione richiesta abbiamo modificato per mantenere i valori inseriti quando si cambia articolo, e di conseguenza verrà calcolato a priori sul listino master. 
      Se, si vuole usare il personalizzato è sufficiente resettare lo sconto a 0. Modifica evolutiva - da valutare post stabilizzazione versione in prod.
-*** TODO [#C] 33 - difficoltà inserimento ordine mobile - duplicati e articolo vuoto impossibile da eliminare :bug:mobile:ordini:verifica:
+*** PEND [#C] 33 - difficoltà inserimento ordine mobile - duplicati e articolo vuoto impossibile da eliminare :bug:mobile:ordini:verifica:
    -  [2025-11-14 Fri 10:19] \\
      DA RIPRODURRE 
+      Inserimento ordine da mobile il sistema a duplicato ordine e articoli. 
+      CC000505-000 FONDAZIONE BERARDI-MANZONI, Ordine ORD001238, ORD001239, 
+      nell'ordine 1238 diversi articoli si sono duplicati ed inoltre è stato inserito 
+      un articolo vuoto impossibile da cancellare, come da screen qui sotto. 
 *** PEND [#B] 34 - causali prodotti acquistati - aggiungere documento DTCR con prezzo 0 o flag SM :sync:francesca:
    -  [2025-11-14 Fri 10:55] \\
      Il problema di fatto sembra non essere quello segnalato ma c'entra con Daniele,
@@ -230,6 +230,9 @@
      L'agente deve vedere i prodotti già acquistati 
      DA COMUNICARE A DANIELE DI AGGIUNGERE LA LISTA DI QUESTI ARTICOLI NEI DATI -- Il campo non è necessario.
 *** DONE [#C] 36 - Maggiore visibilità ricarichi - verde sopra 34%, rosso da 33.99% in giù :ordini:visual:
+    CLOSED: [2025-11-25 Tue 12:02]
+    -  [2025-11-25 Tue 11:11] \\
+      Manca il verde (31-33-35)
    -  [2025-11-17 Mon 11:54] \\
      Commit: b7f97483
    -  [2025-11-14 Fri 12:11] \\
@@ -268,7 +271,7 @@
    -  [2025-11-14 Fri 10:59] \\
      Per prezzi con sconto sia visibile in fattura che non visibili in fattura sottolineare errore 
      di cella sia su sconto (rosso dal 30.99% in su) che ricarico (rosso da 33.99% in giù)
-*** WARN [#B] 40 - salvataggio ordine - modificare “informazioni aggiuntive” anche senza modifica avanzata :ordini:evo:visual:
+*** TODO [#B] 40 - salvataggio ordine - modificare “informazioni aggiuntive” anche senza modifica avanzata :ordini:evo:visual:
    -  [2025-11-18 Tue 10:11] \\
      Questa vista era stata aggiunta a posteriori, ma essendo che inizialmente é
      stato richiesto di avere questo tab in sola visualizzazione, l'aggiornamento
@@ -325,7 +328,7 @@
    -  [2025-11-18 Tue 10:45] \\
      Implementazione completata, aggiunto bordo blu congruente alle drop-down e input
      selezionati in precedenza con il tab.
-*** NEXT [#A] 50 - Rilettura personalizzato su ordine - aggiornare prezzi personalizzati con “Aggiorna ordine” :ordini:evo:
+*** PEND [#A] 50 - Rilettura personalizzato su ordine - aggiornare prezzi personalizzati con “Aggiorna ordine” :ordini:evo:
     -  [2025-11-20 Thu 12:21] \\
       Anche questo punto risulta abbastanza problematico.
       Il problema fondamentale é il fatto che l'effettivo prezzo ordine viene
@@ -372,13 +375,22 @@
    -  [2025-11-14 Fri 15:30] \\
      Non chiaro verificare se c'é SD collegato
 *** TODO [#B] 56 - filtro ricerca interventi - aggiungere filtro “Stato di intervento” :evo:filter:
-*** TODO [#C] 57 - visualizzazione schermata - aumentare elementi per pagina a 50.000 :evo:visual:interventi:
+*** DONE [#C] 57 - visualizzazione schermata - aumentare elementi per pagina a 50.000 :evo:visual:interventi:
+    CLOSED: [2025-11-24 Mon 17:24]
+    -  [2025-11-24 Mon 17:24] \\
+      Gli elementi per pagina sono già impostabili fino a 100 elementi. Se la richiesta é "50000", questo non é possibile.
    -  [2025-11-14 Fri 10:20] \\
      NOV - Potrebbe rallentare l'elaborazione per mostrare i risultati.
 *** TODO [#C] 58 - secondo tecnico intervento - aggiungere possibilità gestione doppio tecnico :evo:
    -  [2025-11-17 Mon 15:39] \\
      Questa gestione é più complicata del previsto, da valutare con cliente.
-*** TODO [#B] 60 - Gruppo Articoli - mantenere solo 7 gruppi, possibilità multi-gruppo se semplice :bug:articoli:
+*** DONE [#B] 60 - Gruppo Articoli - mantenere solo 7 gruppi, possibilità multi-gruppo se semplice :bug:articoli:
+    CLOSED: [2025-11-25 Tue 10:10]
+    -  [2025-11-25 Tue 10:10] \\
+      Gruppi richiesti implementati, per ora fatta un implementazione semplificata per
+      abilitare la funzionalità, il multi gruppo da valutare.
+    -  [2025-11-24 Mon 17:59] \\
+      Gruppi creati, non sembra salvare all'interno del form.
    -  [2025-11-14 Fri 11:09] \\
      A noi ne bastano 7 gruppi e non abbiamo bisogno di tenerli manutentarli o aggiungerne altri nel prossimo futuro Servirebbe anche di poter associare più gruppi ad un solo articoli 
      (ma non è prioritario ora) 
@@ -391,7 +403,7 @@
 *** TODO [#C] 64 - richiesta indirizzo in nota semplice - precompilare mail agente in note semplici
   -  [2025-11-14 Fri 10:20] \\
     In "Nota semplice" inserire l'indirizzo dell'agente collegato
-*** TODO [#B] 67 - lettura personalizzato offerta-ordine - personalizzati non letti su cc 3218-00 off. 326-2025 :bug:ordini:offerte:verifica:mobile:
+*** PEND [#B] 67 - lettura personalizzato offerta-ordine - personalizzati non letti su cc 3218-00 off. 326-2025 :bug:ordini:offerte:verifica:mobile:
    Buongiorno,  
     segnaliamo che in web e mobile, cc 3218-00 off. 326-2025 il sistema non sta
     presentando i prezzi da listino personalizzato. Il listino è correttamente
@@ -407,8 +419,10 @@
    CHIUSO: [2025-11-17 Mon 15:41]
    -  [2025-11-17 Mon 15:40] \\
      Duplicato di 34
-*** TODO [#B] 70 - Stampa Offerta - modificare carattere descrizione prodotto in PDF/Word :word:offerta:evo:visual:
-*** WARN [#A] 71 - Inserimento nuovo articolo - inserimento non in fondo; coerente con ordine esistente :ordini:bug:replicate:
+*** TODO [#A] 71 - Inserimento nuovo articolo - inserimento non in fondo; coerente con ordine esistente :ordini:bug:replicate:
+    -  [2025-11-25 Tue 14:04] \\
+      Replicato il bug, se viene eliminato un articolo a metà l'articolo ha un bug di
+      numerazione.
    -  [2025-11-17 Mon 14:38] \\
      Tentata la replica del bug senza successo, sarà richiesto ad A.Bianchini di
      eseguire test più approfonditi.
@@ -472,6 +486,28 @@
      determinano la data inserimento dell'ordine.
      Provo a guardarci e in caso verifico con Francesca.
 
+*** DONE [#B] GROUP: Aggiornamento modello caratteri word :evo:word:offerta:visual:
+    CLOSED: [2025-11-25 Tue 16:49]
+    -  [2025-11-25 Tue 16:48] \\
+      Migliorata ulteriormente (messo a 8) con trim a 250 caratteri.
+    -  [2025-11-25 Tue 10:44] \\
+      Le descrizioni se sono troppo lunghe vengono comunque tagliate. Da aumentare
+      quantità caratteri.
+    -  [2025-11-24 Mon 17:40] \\
+      Modello caratteri aggiornato:
+      Descrizione -> Open Sans (9)
+      
+      Per quanto riguarda lo spostamento della descrizione non é possibile.
+      Il template é formattato per un posizionamento specifico ed alterare il
+      posizionamento delle immagini causerebbe un totale ri-facimento della logica.
+**** 22 - stampa offerta word/pdf - aggiornare modello caratteri 
+    -  [2025-11-24 Mon 17:28] \\
+      Duplicato di 70
+   -  [2025-11-14 Fri 10:41] \\
+     Mail 06/09/2025
+**** 70 - Stampa Offerta - modificare carattere descrizione prodotto in PDF/Word 
+    -  [2025-11-24 Mon 17:28] \\
+      Duplicato di 22
 *** NEXT [#A] GROUP: "Riattivazione" Email conferma ordine e offerte.
     -  [2025-11-20 Thu 12:08] \\
       Ho tentato una prima implementazione, ma sto avendo problemi con il recupero
@@ -548,7 +584,7 @@
    -  [2025-11-14 Fri 10:16] \\
      NOV - Rilettura SYNC Fatture (sd-46207)
 
-*** TODO [#C] GROUP: Ordini Evasi :evasi:sync:bug:
+*** TODO [#B] GROUP: Ordini Evasi :evasi:sync:bug:
 **** 13 - lettura ordini evasi caso con dcz - problema lettura evasioni ordini 6216/6215 (dcz) 
    -  [2025-11-14 Fri 15:39] \\
      Secondo francesca ci sono ordini anche lato nostro che non vengono evasi
