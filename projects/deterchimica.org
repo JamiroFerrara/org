@@ -27,7 +27,7 @@
 
    Urgente - Necessario
 
-*** TODO [#C] 7 - Generale - Lentezza specialmente in mobile nel caricamento articoli anagrafiche ecc. :opt:mobile:articoli:
+*** WARN [#C] 7 - Generale - Lentezza specialmente in mobile nel caricamento articoli anagrafiche ecc. :opt:mobile:articoli:
 *** DONE [#C] 9 - errore lettura ordini - web e mobile cc 000001-61 non rileggono ordini :sync:ordini:
    CHIUSO: [2025-11-14 Fri 10:04]
    -  [2025-11-22 Mon 12:59] \\
@@ -103,7 +103,7 @@
      ASPETTATIVA: il sistema deve permettere l'inserimento, 
      Deve presentare l'avviso ma non deve essere un errore bloccato, l'articolo duplicato una volta inserito deve essere evidenziato. 
      Al momento il sistema segnala l'errore e non consente la reimmissione (deve avvenire solo nell'inserimento web)
-*** TODO [#C] 18 - Salvataggio offerte - off. 356 cc 3120 problemi salvataggio/offerta grande :bug:replicate:
+*** WARN [#C] 18 - Salvataggio offerte - off. 356 cc 3120 problemi salvataggio/offerta grande :bug:replicate:
    -  [2025-11-14 Fri 15:29] \\
      Non chiaro come replicare.
    -  [2025-11-14 Fri 10:17] \\
@@ -130,9 +130,10 @@
    -  [2025-11-14 Fri 10:17] \\
      è stato modificato il template, utilizza una vecchia versione.
      Se possibile, riepire eventuali spazi vuoti
-*** NEXT [#B] 20 - visibilità articoli acquistati - evidenziare articoli acquistati anche senza listino :evo:visual:
+*** TODO [#B] 20 - visibilità articoli acquistati - evidenziare articoli acquistati anche senza listino :evo:visual:
     -  [2025-11-20 Thu 14:49] \\
-      Da capire come fare join sugli articoli acquistati basandomi sulla riga d'ordine
+      - Da capire come fare join sugli articoli acquistati basandomi sulla riga d'ordine.
+      - Come mostro la visibiltà?
    -  [2025-11-14 Fri 10:40] \\
      -Gli articoli precedentemente acquistati 
       (non ordinati il sistema deve leggere nell’anagrafica articolo acquistati) 
@@ -176,6 +177,8 @@
       commit: b714e616
       Evidenziare con cella rossa gli articolo prezzo Acq. 0,00€ (es off000330 p00016778)
 *** TODO [#C] 25 - visualizzazione schermata - riquadro numero offerta colorato in base a stato :evo:visual:francesca:
+    -  [2025-11-27 Thu 16:53] \\
+      Da aggiungere etichette
    -  [2025-11-18 Tue 09:48] \\
      Il riquadro numero offerta colorato oltre che a essere brutto puo andare in
      conflitto con altre logiche di colori già presenti sulla riga.
@@ -189,7 +192,7 @@
 *** DONE [#B] 29 - visualizzazione schermata - aggiungere simbolo % su sconto :bug:visual:offerte:
    CHIUSO: [2025-11-17 Mon 14:05]
    In inserimento offerta manca simbolo % su sconto
-*** DONE [#B] 31 - ordinamento Articoli in ordine mobile→web - ordinamento alfanumerico, numerici prima :ordini:evo:visual:francesca:
+*** TEST [#B] 31 - ordinamento Articoli in ordine mobile→web - ordinamento alfanumerico, numerici prima :ordini:evo:visual:francesca:
     CLOSED: [2025-11-27 Thu 16:15]
     -  [2025-11-27 Thu 16:12] \\
       Ordini fase controllo: 
@@ -289,7 +292,7 @@
    -  [2025-11-14 Fri 10:59] \\
      Per prezzi con sconto sia visibile in fattura che non visibili in fattura sottolineare errore 
      di cella sia su sconto (rosso dal 30.99% in su) che ricarico (rosso da 33.99% in giù)
-*** TODO [#B] 40 - salvataggio ordine - modificare “informazioni aggiuntive” anche senza modifica avanzata :ordini:evo:visual:
+*** WARN [#B] 40 - salvataggio ordine - modificare “informazioni aggiuntive” anche senza modifica avanzata :ordini:evo:visual:
    -  [2025-11-18 Tue 10:11] \\
      Questa vista era stata aggiunta a posteriori, ma essendo che inizialmente é
      stato richiesto di avere questo tab in sola visualizzazione, l'aggiornamento
@@ -326,7 +329,11 @@
      Con ordine aperto nascondere per gli utenti la colonna Sc.Max che al momento non è valorizzata.
    -  [2025-11-14 Fri 10:19] \\
      Spostare in fondo alla tabella
-*** TODO [#B] 45 - barra info - lasciare “Informazioni aggiuntive” sempre aperta :ordini:evo:visual:mobile:zecchetti:
+*** DONE [#B] 45 - barra info - lasciare “Informazioni aggiuntive” sempre aperta :ordini:evo:visual:mobile:zecchetti:
+    CLOSED: [2025-11-27 Thu 16:45]
+    -  [2025-11-27 Thu 16:45] \\
+      L.Z dovrebbe aver implementato questa funzione, disponibile con il prossimo
+      rilascio mobile.
    -  [2025-11-14 Fri 11:01] \\
      Lasciare barra “Informazione aggiuntive” all’interno dell’ordine sempre aperta
    -  [2025-11-14 Fri 10:19] \\
@@ -347,7 +354,7 @@
    -  [2025-11-18 Tue 10:45] \\
      Implementazione completata, aggiunto bordo blu congruente alle drop-down e input
      selezionati in precedenza con il tab.
-*** NEXT [#A] 50 - Rilettura personalizzato su ordine - aggiornare prezzi personalizzati con “Aggiorna ordine” :ordini:evo:
+*** TEST [#A] 50 - Rilettura personalizzato su ordine - aggiornare prezzi personalizzati con “Aggiorna ordine” :ordini:evo:
     -  [2025-11-25 Tue 17:33] \\
       Confermo che la richiesta é soltanto come riferimento.
     -  [2025-11-20 Thu 12:21] \\
@@ -386,7 +393,13 @@
    CHIUSO: [2025-11-14 Fri 13:52]
    -  [2025-11-14 Fri 10:20] \\
      Solo negli ordini!!! - Disabilitare o rimuovere. (serve solo per le offerte)
-*** TODO [#C] 53 - visibilità data evasione completa - mostrare in mobile :mobile:evo:visual:zecchetti:
+*** TEST [#C] 53 - visibilità data evasione completa - mostrare in mobile :mobile:evo:visual:zecchetti:
+    CLOSED: [2025-11-27 Thu 16:50]
+    -  [2025-11-27 Thu 16:46] \\
+      Luca Zecchetti mi comunica che noi non sincronizziamo una data di evasione sulle
+      righe ma mostriamo se gli articoli sono stati evasi o meno. 
+      Aggiunto un check sulla lista che mostra se almeno uno degli articoli
+      della lista é stato evaso come da richiesta Jacopo.
    -  [2025-11-14 Fri 10:20] \\
      Aggiungere la data di evasione nell'elenco degli ordini inevasi - 
      è importante individuare l'informazione dell'evasione dell'ordine.
@@ -402,7 +415,7 @@
       Gli elementi per pagina sono già impostabili fino a 100 elementi. Se la richiesta é "50000", questo non é possibile.
    -  [2025-11-14 Fri 10:20] \\
      NOV - Potrebbe rallentare l'elaborazione per mostrare i risultati.
-*** TODO [#C] 58 - secondo tecnico intervento - aggiungere possibilità gestione doppio tecnico :evo:
+*** WARN [#C] 58 - secondo tecnico intervento - aggiungere possibilità gestione doppio tecnico :evo:
    -  [2025-11-17 Mon 15:39] \\
      Questa gestione é più complicata del previsto, da valutare con cliente.
 *** DONE [#B] 60 - Gruppo Articoli - mantenere solo 7 gruppi, possibilità multi-gruppo se semplice :bug:articoli:
@@ -440,7 +453,7 @@
    CHIUSO: [2025-11-17 Mon 15:41]
    -  [2025-11-17 Mon 15:40] \\
      Duplicato di 34
-*** TODO [#A] 71 - Inserimento nuovo articolo - inserimento non in fondo; coerente con ordine esistente :ordini:bug:replicate:
+*** NEXT [#A] 71 - Inserimento nuovo articolo - inserimento non in fondo; coerente con ordine esistente :ordini:bug:replicate:
     -  [2025-11-25 Tue 14:04] \\
       Replicato il bug, se viene eliminato un articolo a metà l'articolo ha un bug di
       numerazione.
@@ -484,7 +497,40 @@
      Confermo che esite nel dettaglio ordini -> position: "sticky"
    -  [2025-11-14 Fri 11:14] \\
      Appartentemente questa funzionalità esiste su altre parti.
-*** NEXT [#A] 74 - Ordini del lunedì - sostituite entrambe le date → correggere logica :ordini:sync:bug:francesca:
+*** TEST [#A] 74 - Ordini del lunedì - sostituite entrambe le date → correggere logica :ordini:sync:bug:francesca:
+    -  [2025-11-28 Fri 09:19] \\
+      Daniele mi ha confermato che leggono il momento in cui viene syncronizzato
+      l'ordine piuttosto del momento di creazione.
+    -  [2025-11-27 Thu 16:45] \\
+      Ciao Daniele,
+      
+      ti scrivo per fare il punto sugli "ordini del lunedi".
+      Da parte mia sincronizziamo soltanto la "reference_date", cioè DataDocumento, che è la data di creazione dell’ordine.
+      
+      Il cliente segnala che nel front‑end AdHoc il campo “Del” mostra invece la data di invio (sincronizzazione). 
+      
+      Guardando le tabelle, mi sembra che voi stiate usando DataOperazione al posto di DataDocumento, così il valore che vediamo è quello aggiornato alla sync, non quella di creazione.
+      
+      Nel caso i miei sospetti fossero corretti, sarebbe utile impostare “Del” con la data di creazione dell’ordine, non con quella di sync. (quindi DataDocmento)
+      
+      Se vedi diversamente, fammi sapere cosa pensi stia succedendo.
+      
+      ------------------------------------------------------
+      DataDocumento                      DataOperazione
+      (Data creazione ordine)       (Data esecuzione sync)
+      2025-05-09 09:24                     2025-05-12 12:43
+      ------------------------------------------------------
+      
+      Grazie e a presto,  
+      Jamiro
+    -  [2025-11-27 Thu 16:17] \\
+      DANIELE SW2000: 
+        Attualmente io scrivo 2 campi data: (righe lunedì)
+      
+       - la DATA ORDINE che viene valorizzata con la data di scrittura dell'ordine (è la data che compare quando fai nuovo ordine su ad hoc, la data di sistema, in pratica)
+       - la DATA DI INSERIMENTO, valorizzata con le informazioni contenute in DATA OPERAZIONE sulla testata che mi arriva da Novigo. (ora penso sia la data che identifica quando è stato inserito l'ordine nel loro sistema).
+      
+      Che sia la seconda data che stia dando problemi? Anche nel vecchio CRM mi veniva passata una data di inserimento, come giustamente hai fatto notare. Posso comunque rimuoverla oppure leggere una informazione diversa, in tal caso mi devono far sapere quale.
     -  [2025-11-25 Tue 16:55] \\
       Da chiarire con Daniele, verificare anche la mail inoltrata.
    -  [2025-11-17 Mon 14:54] \\
@@ -531,8 +577,26 @@
 **** 70 - Stampa Offerta - modificare carattere descrizione prodotto in PDF/Word 
     -  [2025-11-24 Mon 17:28] \\
       Duplicato di 22
-*** DONE [#A] GROUP: "Riattivazione" Email conferma ordine e offerte.
+*** NEXT [#A] GROUP: "Riattivazione" Email conferma ordine e offerte.
     CLOSED: [2025-11-27 Thu 15:23]
+    -  [2025-11-28 Fri 15:39] \\
+      Ciao Jamiro, 
+      Qui sotto il prospetto. Non inserirei il numero di ordine visto  che poi non è possibile per l'agente rintracciarlo dato che viene riletto e presentato quello in ahr.
+      
+      Ordine – invio e campi
+      | Tipo utente          | Tipo azione  | Invia mail | Momento di invio                    | Indirizzi che ricevono                                                 | Cod. destinazione+agente | Data          | Num. ORD. CRM | Nota interna     | Consegna                     | Codici (riepilogo)                             | Utente che inserisce |
+      |----------------------+--------------+------------+-------------------------------------+------------------------------------------------------------------------+--------------------------+---------------+---------------+------------------+------------------------------+------------------------------------------------+----------------------|
+      | agente               | INVIO ORDINE | si         | Alla ricezione da parte del sistema | Agente proprietario del cliente                                        | PROPIETARIO CL           | data di invio | NO            | Testo della nota | Consegna segnata sull'ordine | Riepilogo di tutti i codici inseriti in ordine | si                   |
+      | ispettore e capoarea | INVIO ORDINE | si         | Alla ricezione da parte del sistema | 1) proprietario cliente 2) ispettore o capoarea che ha inserito ordine | PROPIETARIO CL           | data di invio | NO            | Testo della nota | Consegna segnata sull'ordine | Riepilogo di tutti i codici inseriti in ordine | si                   |
+      | ufficio              | INVIO ORDINE | si         | Alla ricezione da parte del sistema | Agente proprietario del cliente                                        | PROPIETARIO CL           | data di invio | NO            | Testo della nota | Consegna segnata sull'ordine | Riepilogo di tutti i codici inseriti in ordine | si                   |
+
+      Offerta – invio e campi
+      | Tipo utente          | Tipo azione | Invia mail | Momento di invio                    | Indirizzi che ricevono | Cod. destinazione+agente | Data            | Num. Off. CRM | Nota interna | Consegna | Utente che inserisce |
+      |----------------------+-------------+------------+----------------------------------+---------------------------+--------------------------+-----------------+---------------+--------------+----------+----------------------|
+      | agente               | INVIO OFFERTA| SI        | Alla ricezione da parte del sistema | offerte@deterchimica.it| PROPIETARIO CL           | data di invio   | SI            | NO           | NO       | SI                   |
+      | ispettore capoarea   | INVIO OFFERTA| SI        | Alla ricezione da parte del sistema | offerte@deterchimica.it| PROPIETARIO CL           | data di invio   | SI            | NO           | NO       | SI                   |
+      | ufficio              | INVIO OFFERTA| NO        | –                                   | –                      | –                        | –               | –             | –            | –        | –                    |
+
     -  [2025-11-27 Thu 14:41] \\
       Implementata prima versione e-mail ordini, non mi é chiaro pero a chi dev'essere
       inviata questa email. Ho chiesto a Francesca chiarimenti.
@@ -617,6 +681,10 @@
      NOV - Rilettura SYNC Fatture (sd-46207)
 
 *** TODO [#B] GROUP: Ordini Evasi :evasi:sync:bug:
+    -  [2025-11-28 Fri 09:20] \\
+      Per questa situazione degli ordini evasi, credo sia intelligente aggiungere una
+      validazione nel tool di test di paragone un check sull'evasione degli ordini.
+      Importante capire cosa sta succedendo.
 **** 13 - lettura ordini evasi caso con dcz - problema lettura evasioni ordini 6216/6215 (dcz) 
    -  [2025-11-14 Fri 15:39] \\
      Secondo francesca ci sono ordini anche lato nostro che non vengono evasi
