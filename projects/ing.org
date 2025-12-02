@@ -1,6 +1,6 @@
 * ING :ing:
-** TODO Passaggio di consegne ING Dataroom :ing:dataroom:
-   DEADLINE: <2025-11-28 Fri>
+** DONE Passaggio di consegne ING Dataroom                        :ing:dataroom:
+   DEADLINE: <2025-11-28 Fri> CLOSED: [2025-12-02 Tue 08:54]
    - [X] Frontend
    - [X] Backend
-   - [ ] Database dump
+   - [X] Database dump

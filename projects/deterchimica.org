@@ -1,4 +1,19 @@
 * Deterchimica :dtm:
+** DET-1566 :1566:
+*** TODO Rilettura Ordini Approvati -  la numerazione ordine crm e non la numerazione riletta da ahr :bug:sync:ordini:
+    Buongiorno chiediamo una verifica,  
+      il sistema presenta per gli ordini approvati il 28/11/2025 la numerazione ordine crm e non la numerazione riletta da ahr: esempio cc8252-00 presenta ORD0001469 anzi che 20728 . 
+      Sia in WEB che in MOBILE.  
+
+      1469 è 20706 CORRETTO Presenta n. 20706 data ord. 27/11/2025 Data approvazione 28/11/2025 data in AHR 28/11/2025 
+      1469 è 20728 presenta 1469 
+      1470 è 20733 presenta 1470 
+      1343 è 20739 presenta 1343 
+      1473 è 20744 presenta 1473 
+      1474 è 20743 presenta 1474 
+      1476 è 20747 presenta 1476 
+      1477 è 20748 presenta 1477
+
 ** DET-1546 :1546:
 *** DONE [#A] 2 - Campo consegne clienti - Sicronizzazione anche in scrittura con i campi di AHR per: Referente - consegne - giorno chiusura - telefono - note di consegna - mail su sedi e destinazioni interfaccairsi con Software200 :evo:sync:
    CHIUSO: [2025-11-19 Wed 11:17]
