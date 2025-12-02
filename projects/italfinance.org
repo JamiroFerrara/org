@@ -1,0 +1,25 @@
+* Italfinance :italfinance:
+** TODO ITF2020001-1915 Richiamo servizi Facile.it :facile:
+   -  [2025-12-02 Tue 11:48] \\
+     Implementata typesafety per le chiamate di facile:
+     - utenti
+     - company
+     - contratti
+     
+     Ci sono delle discrepanze tra i tipi che si aspetta facile, probabilmente da
+     verificare meglio.
+     
+    - [ ] Align utenti DTO  
+    - [ ] Align company DTO  
+    - [ ] Align contract DTO  
+     
+     Inoltre bisogna creare una pipeline di test ed implementare le get per poter
+     garantire il flusso di dati.
+     
+    - [ ] Pipeline flusso dati per validazione  
+     
+     Infine bisogna fare l'import massivo dei dati per terminare l'integrazione con Facile.
+     
+    - [ ] Import massivo utenti  
+    - [ ] Import massivo company  
+    - [ ] Import massivo contract

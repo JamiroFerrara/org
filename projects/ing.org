@@ -1,4 +1,6 @@
 * ING :ing:
+** TEST ITF2020001-1915
+   If user is null don't log in the table audit_certificate
 ** DONE Passaggio di consegne ING Dataroom                        :ing:dataroom:
    DEADLINE: <2025-11-28 Fri> CLOSED: [2025-12-02 Tue 08:54]
    - [X] Frontend

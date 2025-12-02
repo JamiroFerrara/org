@@ -1,39 +1,55 @@
-* Allitude :allitude:apb:
-** Classificazioni EVO :cla:
-*** APB-860 :860:
-**** Edit Massivo Flag 
-***** DONE Togliere dal filtro flag l'elenco di quelli calcolati automaticamente
+* Classificazioni EVO :cla:allitude:apb:
+** APB-860 :860:
+*** Edit Massivo Flag 
+**** TODO Mettere la scelta flag come primo elemento da selezionare
+  - Evidenziarlo (es. colore o icona).
+  - Aggiungere nota sotto titolo “EDIT MULTIPLO”: 
+    "Selezionare un attributo di processo per procedere all’edit".
+
+**** TODO Ordinare l’elenco nodi secondo la gerarchia CLA
+  - Usare ORDER BY sulla colonna nomeOrd della tabella CLA_*NOMIGERARCHICI**.
+
+**** TODO Rimuovere il filtro sui livelli
+**** TODO Correzione bug: modificando un flag il nodo viene svuotato
+  - Indagare e impedire il reset completo dei dati del nodo.
+**** DONE Togliere dal filtro flag l'elenco di quelli calcolati automaticamente
       CLOSED: [2025-11-24 Mon 11:07]
-***** DONE Mettere anche il valore “nessuna selezione” in tendina perché se scegli un valore non c’è modo poi di resettare la scelta ma devo chiudere il tab                                                                     
+**** DONE Mettere anche il valore “nessuna selezione” in tendina perché se scegli un valore non c’è modo poi di resettare la scelta ma devo chiudere il tab                                                                     
       CLOSED: [2025-11-24 Mon 11:39]
       -  [2025-11-24 Mon 11:20] \\
         Rimossa nesuna selezione
-***** WARN Mettere tipologia flag come selezione obbligatoria                                                            
+**** WARN Mettere tipologia flag come selezione obbligatoria                                                            
       -  [2025-11-24 Mon 11:19] \\
         Rendere obbligatorio
       -  [2025-11-21 Fri 14:15] \\
         Se metto selezione flag come obbligatorio, non ha molto senso avere il valore
         nessuna selezione dal momento che é obbliagtorio.
-**** Edit massivo risorse PO e Strutture delegate                                                                      
-***** DONE Evidenziare meglio il significato delle tre colonne anche nell’interfaccia (un titoletto-intestazione colonna?)
+*** Edit massivo risorse PO e Strutture delegate                                                                      
+**** TODO Ordinare i nodi per gerarchia (come per la ricerca FLAG)
+  - Visualizzazione più intuitiva.
+
+**** TODO Verificare aggiornamento variazione strutture
+  - Il PO si aggiorna correttamente; le strutture non vengono modificate né generano errori.
+
+**** DONE Evidenziare meglio il significato delle tre colonne anche nell’interfaccia (un titoletto-intestazione colonna?)
       CLOSED: [2025-11-24 Mon 12:10]
-***** PEND Creare un filtro anche per mostrare i nodi “VUOTI” 
+**** PEND Creare un filtro anche per mostrare i nodi “VUOTI” 
       -  [2025-11-24 Mon 12:09] \\
         Pending, la richiesta non ha molto senso con la logica impostata per la modale
         di riferimento. In stand-by
       Magari un valore in più nella lista tipi oppure un flag proprio nuovo? 
       quindi ottenere l’elenco processi che hanno vuoto o PO o struttura delegata (quindi la primacolonna sarà Blank) 
       e posso selezionare quindi il nuovo valore da impostare                                     
-**** Sposta Nodo
-***** NEXT Sposta in Risulta sempre "No Result".
-**** Rename Etichette
-***** WARN Strutture delegate in **STRUTTURE**                                                                               
+*** Sposta Nodo
+**** TODO Sposta in Risulta sempre "No Result".
+*** Rename Etichette
+**** WARN Strutture delegate in **STRUTTURE**                                                                               
       -  [2025-11-20 Thu 17:14] \\
         Facendo string search nel progetto non mi risulta alcuna stringa "Strutture Delegate"
-***** DONE Tipo Responsabilità in **RESPONSABILITA** '                                                                       
+**** DONE Tipo Responsabilità in **RESPONSABILITA** '                                                                       
       CLOSED: [2025-11-20 Thu 17:14]
-***** DONE ID Univoco in **ID POSIZIONALE**                                                                                  
+**** DONE ID Univoco in **ID POSIZIONALE**                                                                                  
       CLOSED: [2025-11-20 Thu 17:14]
 
-** Controlla EVO :controlla:
-** PMS :pms:
+* Controlla EVO :controlla:allitude:apb:
+* PMS :pms:allitude:apb:
