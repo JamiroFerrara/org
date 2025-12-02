@@ -1,39 +1,55 @@
 * Classificazioni EVO :cla:allitude:apb:
 ** APB-860 :860:
 *** Edit Massivo Flag 
-**** TODO Mettere la scelta flag come primo elemento da selezionare
+**** PEND Mettere la scelta flag come primo elemento da selezionare
+     -  [2025-12-02 Tue 13:53] \\
+       Il colore rosso, non ha senso perché é un errore. 
+       Io preselezionerei, in modo da non apparire vuoto a priori.
   - Evidenziarlo (es. colore o icona).
   - Aggiungere nota sotto titolo “EDIT MULTIPLO”: 
     "Selezionare un attributo di processo per procedere all’edit".
 
-**** TODO Ordinare l’elenco nodi secondo la gerarchia CLA
+**** DONE Ordinare l’elenco nodi secondo la gerarchia CLA              :ARCHIVE:
+     CLOSED: [2025-12-02 Tue 14:03]
   - Usare ORDER BY sulla colonna nomeOrd della tabella CLA_*NOMIGERARCHICI**.
 
-**** TODO Rimuovere il filtro sui livelli
-**** TODO Correzione bug: modificando un flag il nodo viene svuotato
+**** PEND Rimuovere il filtro sui livelli
+     -  [2025-12-02 Tue 14:05] \\
+       Quindi dal 4 in poi a priori?
+**** DONE Correzione bug: modificando un flag il nodo viene svuotato
+     CLOSED: [2025-12-02 Tue 17:19]
+     -  [2025-12-02 Tue 17:06] \\
+       Questo mi risulta abbastanza complesso per come funziona la logica.
   - Indagare e impedire il reset completo dei dati del nodo.
-**** DONE Togliere dal filtro flag l'elenco di quelli calcolati automaticamente
+**** DONE Togliere dal filtro flag l'elenco di quelli calcolati automaticamente :ARCHIVE:
       CLOSED: [2025-11-24 Mon 11:07]
-**** DONE Mettere anche il valore “nessuna selezione” in tendina perché se scegli un valore non c’è modo poi di resettare la scelta ma devo chiudere il tab                                                                     
+**** DONE Mettere anche il valore “nessuna selezione” in tendina perché se scegli un valore non c’è modo poi di resettare la scelta ma devo chiudere il tab :ARCHIVE:
       CLOSED: [2025-11-24 Mon 11:39]
       -  [2025-11-24 Mon 11:20] \\
         Rimossa nesuna selezione
-**** WARN Mettere tipologia flag come selezione obbligatoria                                                            
+**** WARN Mettere tipologia flag come selezione obbligatoria           :ARCHIVE:
       -  [2025-11-24 Mon 11:19] \\
         Rendere obbligatorio
       -  [2025-11-21 Fri 14:15] \\
         Se metto selezione flag come obbligatorio, non ha molto senso avere il valore
         nessuna selezione dal momento che é obbliagtorio.
 *** Edit massivo risorse PO e Strutture delegate                                                                      
-**** TODO Ordinare i nodi per gerarchia (come per la ricerca FLAG)
+**** PEND Ordinare i nodi per gerarchia (come per la ricerca FLAG)
+     -  [2025-12-02 Tue 16:16] \\
+       Presumibilmente si intende sempre l'ordinamento per NomeOrd
   - Visualizzazione più intuitiva.
 
-**** TODO Verificare aggiornamento variazione strutture
+**** DONE Verificare aggiornamento variazione strutture
+     CLOSED: [2025-12-02 Tue 17:20]
+     -  [2025-12-02 Tue 16:19] \\
+         • La variazione di competenza PO qui mi sembra presa correttamente e senza intopp mentre la variazione strutture    
+         invece non mi sembra venga fatta, nel senso che non da errori ma non le aggiorna                                    
+       
   - Il PO si aggiorna correttamente; le strutture non vengono modificate né generano errori.
 
-**** DONE Evidenziare meglio il significato delle tre colonne anche nell’interfaccia (un titoletto-intestazione colonna?)
+**** DONE Evidenziare meglio il significato delle tre colonne anche nell’interfaccia (un titoletto-intestazione colonna?) :ARCHIVE:
       CLOSED: [2025-11-24 Mon 12:10]
-**** PEND Creare un filtro anche per mostrare i nodi “VUOTI” 
+**** WARN Creare un filtro anche per mostrare i nodi “VUOTI”           :ARCHIVE:
       -  [2025-11-24 Mon 12:09] \\
         Pending, la richiesta non ha molto senso con la logica impostata per la modale
         di riferimento. In stand-by
@@ -41,14 +57,16 @@
       quindi ottenere l’elenco processi che hanno vuoto o PO o struttura delegata (quindi la primacolonna sarà Blank) 
       e posso selezionare quindi il nuovo valore da impostare                                     
 *** Sposta Nodo
-**** TODO Sposta in Risulta sempre "No Result".
+**** DONE Sposta in Risulta sempre "No Result".                        :ARCHIVE:
+     CLOSED: [2025-12-02 Tue 16:20]
 *** Rename Etichette
-**** WARN Strutture delegate in **STRUTTURE**                                                                               
+**** DONE Strutture delegate in **STRUTTURE**                          :ARCHIVE:
+     CLOSED: [2025-12-02 Tue 16:21]
       -  [2025-11-20 Thu 17:14] \\
         Facendo string search nel progetto non mi risulta alcuna stringa "Strutture Delegate"
-**** DONE Tipo Responsabilità in **RESPONSABILITA** '                                                                       
+**** DONE Tipo Responsabilità in **RESPONSABILITA** '                  :ARCHIVE:
       CLOSED: [2025-11-20 Thu 17:14]
-**** DONE ID Univoco in **ID POSIZIONALE**                                                                                  
+**** DONE ID Univoco in **ID POSIZIONALE**                             :ARCHIVE:
       CLOSED: [2025-11-20 Thu 17:14]
 
 * Controlla EVO :controlla:allitude:apb:

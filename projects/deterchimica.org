@@ -1,7 +1,22 @@
 * Deterchimica :dtm:
 ** DET-1566 :1566:
-*** TODO Rilettura Ordini Approvati -  la numerazione ordine crm e non la numerazione riletta da ahr :bug:sync:ordini:
-    Buongiorno chiediamo una verifica,  
+*** TODO [#B] Rilettura Ordini Approvati -  la numerazione ordine crm e non la numerazione riletta da ahr :bug:sync:ordini:
+    -  [2025-12-02 Tue 17:54] \\
+      Verifica Jamiro:
+      Effettivamente sembra aver letto il dato, ma non aver sostituito il
+      codice. 
+      - [ ] Aggiungi al tool di comparison il check del codice.
+      - [ ] Debug con dump di prod come mai non é stato sostituito.
+
+      1469 è 20728 presenta 1469 -> OK
+      1470 è 20733 presenta 1470 -> KO
+      1343 è 20739 presenta 1343 -> KO
+      1473 è 20744 presenta 1473 -> KO
+      1474 è 20743 presenta 1474 -> OK
+      1476 è 20747 presenta 1476 -> KO
+      1477 è 20748 presenta 1477 -> KO
+
+    - Buongiorno chiediamo una verifica,  
       il sistema presenta per gli ordini approvati il 28/11/2025 la numerazione ordine crm e non la numerazione riletta da ahr: esempio cc8252-00 presenta ORD0001469 anzi che 20728 . 
       Sia in WEB che in MOBILE.  
 
@@ -109,7 +124,7 @@
      categoria.
      
      Verificare SD-49556
-*** NEXT [#A] 17 - R: web/offerta/articolo doppio - consentire articolo duplicato solo da Backoffice :offerte:evo:
+*** NEXT [#B] 17 - R: web/offerta/articolo doppio - consentire articolo duplicato solo da Backoffice :offerte:evo:
    -  [2025-11-17 Mon 14:22] \\
      L'articolo duplicato é consentito, ma manca l'errore di avviso per l'ordine al momento.
    -  [2025-11-14 Fri 10:33] \\
@@ -191,7 +206,7 @@
       Implementata modifica solo su offerte "fase controllo" come da excel.
       commit: b714e616
       Evidenziare con cella rossa gli articolo prezzo Acq. 0,00€ (es off000330 p00016778)
-*** TODO [#C] 25 - visualizzazione schermata - riquadro numero offerta colorato in base a stato :evo:visual:francesca:
+*** TODO [#C] 25 - visualizzazione schermata - riquadro numero offerta colorato in base a stato :evo:visual:
     -  [2025-11-27 Thu 16:53] \\
       Da aggiungere etichette
    -  [2025-11-18 Tue 09:48] \\
@@ -207,8 +222,17 @@
 *** DONE [#B] 29 - visualizzazione schermata - aggiungere simbolo % su sconto :bug:visual:offerte:
    CHIUSO: [2025-11-17 Mon 14:05]
    In inserimento offerta manca simbolo % su sconto
-*** TEST [#B] 31 - ordinamento Articoli in ordine mobile→web - ordinamento alfanumerico, numerici prima :ordini:evo:visual:francesca:
+*** TEST [#B] 31 - ordinamento Articoli in ordine mobile→web - ordinamento alfanumerico, numerici prima :ordini:evo:visual:
     CLOSED: [2025-11-27 Thu 16:15]
+    -  [2025-12-02 Tue 17:46] \\
+      Da quello che ho capito l'interesse del cliente é più legata ad una fase di
+      controllo. 
+      Principalmente hanno bisogno di vedere gli articoli uguali vicini in modo da non
+      fare errori, su prezzi discordanti.
+      
+      Ho implementato lato ordini controllo la possibilità di ordinare gli articoli
+      schiacciando sulla barra in cima, quindi dovrebbe bastare per quanto riguarda
+      la funzionalità richiesta.
     -  [2025-11-27 Thu 16:12] \\
       Ordini fase controllo: 
       
@@ -246,7 +270,9 @@
       CC000505-000 FONDAZIONE BERARDI-MANZONI, Ordine ORD001238, ORD001239, 
       nell'ordine 1238 diversi articoli si sono duplicati ed inoltre è stato inserito 
       un articolo vuoto impossibile da cancellare, come da screen qui sotto. 
-*** PEND [#B] 34 - causali prodotti acquistati - aggiungere documento DTCR con prezzo 0 o flag SM :sync:francesca:
+*** PEND [#B] 34 - causali prodotti acquistati - aggiungere documento DTCR con prezzo 0 o flag SM :sync:
+    -  [2025-12-02 Tue 17:43] \\
+      Sync massiva eseguita, chiedere se sono visibili i prodotti DTCR
     -  [2025-11-25 Tue 17:34] \\
       Da eseguire sync massiva prodotti acquistati
    -  [2025-11-14 Fri 10:55] \\
@@ -281,7 +307,7 @@
    -  [2025-11-14 Fri 12:24] \\
      In caso di ordine con articoli con prezzo personalizzato evidenziare come 
      errore rosso presentare sulle celle solo ricarico dal 33.9% in giù, non lo sconto
-*** DONE [#B] 38 - articoli prezzo personalizzato - nascondere messaggio “Sconto medio” :ordini:visual:francesca:
+*** DONE [#B] 38 - articoli prezzo personalizzato - nascondere messaggio “Sconto medio” :ordini:visual:
     CLOSED: [2025-11-25 Tue 17:33]
     -  [2025-11-25 Tue 16:58] \\
       Da non considerare.
@@ -324,7 +350,7 @@
      commit: ff7a6d4a
    -  [2025-11-14 Fri 10:19] \\
      Colorato o grassetto
-*** DONE [#A] 42 - etichette colonna - rinominare “Sconto” in “Scont. Medio” :ordini:visual:francesca:
+*** DONE [#A] 42 - etichette colonna - rinominare “Sconto” in “Scont. Medio” :ordini:visual:
     CLOSED: [2025-11-25 Tue 16:54]
    -  [2025-11-14 Fri 11:52] \\
      Per come la vedo io se il tema era risparmiare le colonne questo va in chiaro
@@ -370,6 +396,9 @@
      Implementazione completata, aggiunto bordo blu congruente alle drop-down e input
      selezionati in precedenza con il tab.
 *** TEST [#A] 50 - Rilettura personalizzato su ordine - aggiornare prezzi personalizzati con “Aggiorna ordine” :ordini:evo:
+    -  [2025-12-02 Tue 17:45] \\
+      Implementato tasto di aggiornamento ordine in modo da costringere la rilettura
+      dei prezzi personalizzati.
     -  [2025-11-25 Tue 17:33] \\
       Confermo che la richiesta é soltanto come riferimento.
     -  [2025-11-20 Thu 12:21] \\
@@ -512,7 +541,8 @@
      Confermo che esite nel dettaglio ordini -> position: "sticky"
    -  [2025-11-14 Fri 11:14] \\
      Appartentemente questa funzionalità esiste su altre parti.
-*** TEST [#A] 74 - Ordini del lunedì - sostituite entrambe le date → correggere logica :ordini:sync:bug:francesca:
+*** DONE [#A] 74 - Ordini del lunedì - sostituite entrambe le date → correggere logica :ordini:sync:bug:
+    CLOSED: [2025-12-02 Tue 17:43]
     -  [2025-11-28 Fri 09:19] \\
       Daniele mi ha confermato che leggono il momento in cui viene syncronizzato
       l'ordine piuttosto del momento di creazione.
@@ -592,8 +622,12 @@
 **** 70 - Stampa Offerta - modificare carattere descrizione prodotto in PDF/Word 
     -  [2025-11-24 Mon 17:28] \\
       Duplicato di 22
-*** NEXT [#A] GROUP: "Riattivazione" Email conferma ordine e offerte.
+*** TEST [#A] GROUP: "Riattivazione" Email conferma ordine e offerte.
     CLOSED: [2025-11-27 Thu 15:23]
+    -  [2025-12-02 Tue 17:45] \\
+      Prima implementazione completata da testare su staging. L'importante che questa
+      funzionalità non rompa l'attuale funzionamento anche se possibilmente non invia
+      le email correttamente.
     -  [2025-11-28 Fri 15:39] \\
       Ciao Jamiro, 
       Qui sotto il prospetto. Non inserirei il numero di ordine visto  che poi non è possibile per l'agente rintracciarlo dato che viene riletto e presentato quello in ahr.
@@ -793,3 +827,6 @@
     esempio specifico Oste sobrio CC 10367-01, due NOT906407 e 4 mail totali. 
     Abbiamo novità sulla risoluzione di questa tipologia di problemi? Gli agenti che ci segnalano più spesso questo errore sono R.Carillo e F.zorzi.
 *** TODO [#B] Errata attribuzione codice da potenziale a cliente :bug:
+    -  [2025-12-02 Tue 17:42] \\
+      Il meccanismo di attribuzione potenziale a cliente non mi é particolarmente
+      chiaro, verificare con Francesca il meccanismo aspettato.
