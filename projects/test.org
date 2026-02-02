@@ -1,0 +1,38 @@
+#+BEGIN: clocktable :scope file :maxlevel 2 :block today
+|             |      |      |
+| Headline    | L1   | L2   |
+|-------------+------+------|
+| Total time  | 9:00 |      |
+|             |      |      |
+| Project B   | 4:30 |      |
+| Prototyping |      | 4:30 |
+#+END:
+
+* Project A 
+** Design phase 
+   CLOCK: [2025-11-30 Sat 14:00]--[2025-11-30 Sat 19:20] =>  5:20
+** Implementation
+   CLOCK: [2025-12-01 Mon 22:30]--[2025-12-02 Tue 02:15] =>  3:45   ; crosses midnight
+   CLOCK: [2025-12-04 Thu 09:00]--[2025-12-04 Thu 11:30] =>  2:30   ; original entry
+** Review 
+   CLOCK: [2025-12-05 Fri 15:00]--[2025-12-05 Fri 16:45] =>  1:45
+   CLOCK: [2025-12-06 Sat 10:30]--[2025-12-06 Sat 13:00] =>  2:30
+   CLOCK: [2025-12-07 Sun 23:00]--[2025-12-08 Mon 01:30] =>  2:30   ; overnight weekend
+
+* Project B 
+** Research
+   CLOCK: [2025-12-02 Thu 14:15]--[2025-12-02 Thu 15:45] =>  1:30   ; original entry
+   CLOCK: [2025-12-09 Wed 09:45]--[2025-12-09 Wed 12:00] =>  2:15
+   CLOCK: [2025-12-10 Thu 13:30]--[2025-12-10 Thu 17:10] =>  3:40
+** Prototyping
+   CLOCK: [2025-12-11 Fri 20:00]--[2025-12-12 Sat 00:30] =>  4:30   ; spans two days
+   CLOCK: [2025-12-13 Sat 11:00]--[2025-12-13 Sat 14:20] =>  3:20
+   CLOCK: [2025-12-14 Sun 18:45]--[2025-12-14 Sun 21:15] =>  2:30
+
+* Miscellaneous
+** Meetings
+   CLOCK: [2025-12-03 Wed 12:00]--[2025-12-03 Wed 14:00] =>  2:00
+   CLOCK: [2025-12-06 Sat 09:30]--[2025-12-06 Sat 10:15] =>  0:45
+   CLOCK: [2025-12-10 Thu 16:00]--[2025-12-10 Thu 16:30] =>  0:30
+** Administrative
+   CLOCK: [2025-12-04 Thu 17:00]--[2025-12-03 Wed 17:45] =>  0:45

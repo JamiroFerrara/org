@@ -1,6 +1,20 @@
 * Deterchimica :dtm:
+#+BEGIN: clocktable :scope file :maxlevel 3 :block today
+|            |      |    |    |
+| Headline   | L1   | L2 | L3 |
+|------------+------+----+----|
+| Total time | 0:00 |    |    |
+|            |      |    |    |
+#+END:
+
 ** DET-1566 :1566:
-*** TODO [#B] Rilettura Ordini Approvati -  la numerazione ordine crm e non la numerazione riletta da ahr :bug:sync:ordini:
+*** NEXT [#B] Rilettura Ordini Approvati -  la numerazione ordine crm e non la numerazione riletta da ahr :bug:sync:ordini:
+    -  [2025-12-05 Fri 11:43] \\
+      Implementato tool di comparison per confermare mismatch codici ordini
+    :LOGBOOK:
+    CLOCK: [2025-12-05 Fri 14:59]--[2025-12-05 Fri 15:02] => 0:03
+    CLOCK: [2025-12-05 Fri 11:19]--[2025-12-05 Fri 12:04] => 0:45
+    :END:
     -  [2025-12-02 Tue 17:54] \\
       Verifica Jamiro:
       Effettivamente sembra aver letto il dato, ma non aver sostituito il
@@ -30,8 +44,29 @@
       1477 è 20748 presenta 1477
 
 ** DET-1546 :1546:
-*** DONE [#A] 2 - Campo consegne clienti - Sicronizzazione anche in scrittura con i campi di AHR per: Referente - consegne - giorno chiusura - telefono - note di consegna - mail su sedi e destinazioni interfaccairsi con Software200 :evo:sync:
-   CHIUSO: [2025-11-19 Wed 11:17]
+*** PEND [#A] 2 - Campo consegne clienti - Sicronizzazione anche in scrittura con i campi di AHR per: Referente - consegne - giorno chiusura - telefono - note di consegna - mail su sedi e destinazioni interfaccairsi con Software200 :evo:sync:
+    -  [2025-12-05 Fri 15:32] \\
+      Il motivo della discrepanza comunicativa secondo me é dovuto al mismatch delle
+      entità.
+      
+      Lato Novigo, sembrerebbe che di fatto l'unica entità che faccia fede sia la
+      Destination. Il campo consenge visibile nella sezione "Clienti" in realtà sembra
+      che punti alla destinazione 0.
+      
+      In questo momento noi sincronizziamo in lettura ma NON in scrittura dalla
+      tabella DETERCONTI_VISTA / DETERCONTI_TABELLA.
+      
+      Sembrerebbe quindi che faccia fede la destinazione e non il cliente.
+      
+      Presumibilmente se si modifica da ADHOC la tabella DETERCONTI_TABELLA noi
+      leggeremo l'informazione lato Novigo ma di fatto non viene esposta, e la sezione
+      clienti é di fatto un aggregato delle destinazioni 0.
+    :LOGBOOK:
+    CLOCK: [2025-12-05 Fri 15:02]--[2025-12-05 Fri 15:38] => 0:37
+    :END:
+    -  [2025-12-03 Wed 12:37] \\
+      DTM mi comunica che secondo loro comunque ci sono problemi di sync. Bisogna
+      rintracciare a fondo il problema.
    -  [2025-11-19 Wed 11:16] \\
      Io ho verificato la sync sulle destinazioni a me risulta presente sia su
      destinazioni che destinazioni zero
@@ -39,7 +74,7 @@
     Da verificare i 3 campi in descrizione"
     SD-28768 - sd424333
 
-*** DONE [#A] 5 - Estrazione offerte campo codice articolo - richiesta rimozione spazi vuoti nei codici articolo in export Excel :bug:offerte:
+*** DONE [#A] 5 - Estrazione offerte campo codice articolo - richiesta rimozione spazi vuoti nei codici articolo in export Excel :bug:offerte:ARCHIVE:
    CHIUSO: [2025-11-17 Mon 11:45]
    -  [2025-11-17 Mon 11:49] \\
      Rimozione degli spazi vuoti colonna "codiceart." implementata.
@@ -58,7 +93,7 @@
    Urgente - Necessario
 
 *** WARN [#C] 7 - Generale - Lentezza specialmente in mobile nel caricamento articoli anagrafiche ecc. :opt:mobile:articoli:
-*** DONE [#C] 9 - errore lettura ordini - web e mobile cc 000001-61 non rileggono ordini :sync:ordini:
+*** DONE [#C] 9 - errore lettura ordini - web e mobile cc 000001-61 non rileggono ordini :sync:ordini:ARCHIVE:
    CHIUSO: [2025-11-14 Fri 10:04]
    -  [2025-11-22 Mon 12:59] \\
       I problemi di sync dovuti agli ordini sono stati risolti con la
@@ -76,9 +111,9 @@
         Partially synched Orders: 0
         -----------------------------------
 
-*** DONE [#C] 10 - Mancata rilettura ordine - ordini 01/08/2025–05/08/2025 non presentati :sync:ordini:
+*** DONE [#C] 10 - Mancata rilettura ordine - ordini 01/08/2025–05/08/2025 non presentati :sync:ordini:ARCHIVE:
    CHIUSO: [2025-11-14 Fri 10:05]
-*** DONE [#A] 15 - Copie di listino personalizzato - duplicazione listino categoria non funziona :listino:bug:segnalazione:
+*** DONE [#A] 15 - Copie di listino personalizzato - duplicazione listino categoria non funziona :listino:bug:segnalazione:ARCHIVE:
     CLOSED: [2025-11-25 Tue 17:33]
     -  [2025-11-20 Thu 16:14] \\
       Curiosamente ESISTE un listino 4436_2025. 
@@ -124,7 +159,7 @@
      categoria.
      
      Verificare SD-49556
-*** NEXT [#B] 17 - R: web/offerta/articolo doppio - consentire articolo duplicato solo da Backoffice :offerte:evo:
+*** NEXT [#B] 17 - R: web/offerta/articolo doppio - consentire articolo duplicato solo da Backoffice :offerte:evo:ilyass:
    -  [2025-11-17 Mon 14:22] \\
      L'articolo duplicato é consentito, ma manca l'errore di avviso per l'ordine al momento.
    -  [2025-11-14 Fri 10:33] \\
@@ -139,7 +174,16 @@
    -  [2025-11-14 Fri 10:17] \\
      Quando viene premuto il tasto "salva" non procede al caricamento e successivamente ha dato l'errore
 *** DONE [#A] 19 - ordinamento per famiglia - stampe offerte non rispettano raggruppamento per famiglia CRM :word:bug:segnalazione:verifica:
-   CHIUSO: [2025-11-18 Tue 15:34]
+    CLOSED: [2026-01-15 Thu 14:17]
+    :LOGBOOK:
+    CLOCK: [2025-12-05 Fri 12:31]--[2025-12-05 Fri 12:49] => 0:18
+    :END:
+    -  [2025-12-03 Wed 12:38] \\
+      Attualmente l'ordinamento é eseguito per sublinea.
+      - [ ] Aggiorna il raggruppamento per famglia
+    -  [2025-12-03 Wed 09:27] \\
+      L'ordinamento per famiglia utilizza la sub-linea e non l'ordinamento per
+      famiglia.
    -  [2025-11-18 Tue 15:34] \\
      Problema dovrebbe essere risolto, era dovuto ad un errata attribuzione degli
      indici del template.
@@ -160,7 +204,17 @@
    -  [2025-11-14 Fri 10:17] \\
      è stato modificato il template, utilizza una vecchia versione.
      Se possibile, riepire eventuali spazi vuoti
-*** TODO [#B] 20 - visibilità articoli acquistati - evidenziare articoli acquistati anche senza listino :evo:visual:
+*** DONE [#B] 20 - visibilità articoli acquistati - evidenziare articoli acquistati anche senza listino :evo:visual:
+    CLOSED: [2025-12-05 Fri 14:58]
+    -  [2025-12-05 Fri 12:37] \\
+      Implementata modifica BE, esiste un nuovo campo che viene valorizzato al momento
+      dell'inserimento che contiene (bought) che determina se il prodotto é stato
+      acquistato negli ultimi due anni da quel cliente.
+    :LOGBOOK:
+    CLOCK: [2025-12-05 Fri 14:02]--[2025-12-05 Fri 14:58] => 0:56
+    CLOCK: [2025-12-05 Fri 12:49]--[2025-12-05 Fri 13:10] => 0:21
+    CLOCK: [2025-12-05 Fri 12:04]--[2025-12-05 Fri 12:31] => 0:27
+    :END:
     -  [2025-11-20 Thu 14:49] \\
       - Da capire come fare join sugli articoli acquistati basandomi sulla riga d'ordine.
       - Come mostro la visibiltà?
@@ -172,7 +226,7 @@
      All'interno delle offerte è necessario avere il campo "articolo acquistato" collegato.
      Da evidenziare con un colore la riga.
      Range temporale: Acquistato negli ultimi  2 anni
-*** DONE [#B] 21 -  stampa offerta - indicare “IN COMODATO” se flag attivo :word:offerte:bug:
+*** DONE [#B] 21 -  stampa offerta - indicare “IN COMODATO” se flag attivo :word:offerte:bug:ARCHIVE:
     -  [2025-11-25 Tue 10:41] \\
       Excel non ha senso perché se sostituisco la riga si rompono le celle.
    CHIUSO: [2025-11-17 Mon 18:12]
@@ -200,7 +254,7 @@
    Migliorare la leggibilità dei campi editabili, esempio prezzi 70000:  scriverlo 70.000,00 (es off000330 p00016778)
    -  [2025-11-14 Fri 10:18] \\
      Nella schermata dell'ordine è corretto, in offerta no
-*** DONE [#B] 24 - visualizzazione prezzo acquisto - evidenziare in rosso articoli con prezzo Acq. 0,00 :offerte:evo:visual:
+*** DONE [#B] 24 - visualizzazione prezzo acquisto - evidenziare in rosso articoli con prezzo Acq. 0,00 :offerte:evo:visual:ARCHIVE:
     CHIUSO: [2025-11-17 Mon 12:10]
     -  [2025-11-17 Mon 12:10] \\
       Implementata modifica solo su offerte "fase controllo" come da excel.
@@ -219,10 +273,10 @@
      La proposta é al massimo di ripristinare il ribbon come in anagrafica clienti.
    -  [2025-11-17 Mon 16:23] \\
      Ho bisogno del riferimento dei file dei colori e la richiesta.
-*** DONE [#B] 29 - visualizzazione schermata - aggiungere simbolo % su sconto :bug:visual:offerte:
+*** DONE [#B] 29 - visualizzazione schermata - aggiungere simbolo % su sconto :bug:visual:offerte:ARCHIVE:
    CHIUSO: [2025-11-17 Mon 14:05]
    In inserimento offerta manca simbolo % su sconto
-*** TEST [#B] 31 - ordinamento Articoli in ordine mobile→web - ordinamento alfanumerico, numerici prima :ordini:evo:visual:
+*** DONE [#B] 31 - ordinamento Articoli in ordine mobile→web - ordinamento alfanumerico, numerici prima :ordini:evo:visual:
     CLOSED: [2025-11-27 Thu 16:15]
     -  [2025-12-02 Tue 17:46] \\
       Da quello che ho capito l'interesse del cliente é più legata ad una fase di
@@ -257,7 +311,7 @@
      Es. in allegato: articolo HP9042 quello a prezzo pieno è in alto mentre quello in sconto merce è finito in fondo .  
 
      Per le offerte invece l'ordinamento deve essere mantenuto quello di inserimento.
-*** NEXT [#B] 32 - Bug sostituzione articolo ordine - prezzo personalizzato non mantenuto :ordini:evo:
+*** NEXT [#B] 32 - Bug sostituzione articolo ordine - prezzo personalizzato non mantenuto :ordini:evo:ilyass:
    -  [2025-11-14 Fri 10:18] \\
      Nota di Novigo sul file 2025_06_20: 
      Il comportamento rispecchia la logica implementata:  originariamente quando si cambiava l’articolo venivano resettati tutti i dati modificabili (sconti, etc). 
@@ -288,7 +342,7 @@
      
      L'agente deve vedere i prodotti già acquistati 
      DA COMUNICARE A DANIELE DI AGGIUNGERE LA LISTA DI QUESTI ARTICOLI NEI DATI -- Il campo non è necessario.
-*** DONE [#C] 36 - Maggiore visibilità ricarichi - verde sopra 34%, rosso da 33.99% in giù :ordini:visual:
+*** DONE [#C] 36 - Maggiore visibilità ricarichi - verde sopra 34%, rosso da 33.99% in giù :ordini:visual:ARCHIVE:
     CLOSED: [2025-11-25 Tue 12:02]
     -  [2025-11-25 Tue 11:11] \\
       Manca il verde (31-33-35)
@@ -302,12 +356,12 @@
      Le logiche condizionali di questo tipo possono presentare problemi. 
      Anche se i colori sono utili, non esiste un modo per configurare questa condizione autonomamente. 
      Una modifica lato Novigo sarà necessaria.
-*** DONE [#A] 37 - articoli prezzo personalizzato - evidenziare errore solo su ricarico < 33.9% :ordini:visual:
+*** DONE [#A] 37 - articoli prezzo personalizzato - evidenziare errore solo su ricarico < 33.9% :ordini:visual:ARCHIVE:
    CHIUSO: [2025-11-17 Mon 16:06]
    -  [2025-11-14 Fri 12:24] \\
      In caso di ordine con articoli con prezzo personalizzato evidenziare come 
      errore rosso presentare sulle celle solo ricarico dal 33.9% in giù, non lo sconto
-*** DONE [#B] 38 - articoli prezzo personalizzato - nascondere messaggio “Sconto medio” :ordini:visual:
+*** DONE [#B] 38 - articoli prezzo personalizzato - nascondere messaggio “Sconto medio” :ordini:visual:ARCHIVE:
     CLOSED: [2025-11-25 Tue 17:33]
     -  [2025-11-25 Tue 16:58] \\
       Da non considerare.
@@ -326,7 +380,7 @@
    -  [2025-11-14 Fri 12:19] \\
      In caso di ordine con articoli con prezzo personalizzato  
      Non renere visibile il messaggio di Sconto medio nel riquadro a sinistra tra le note degli errori
-*** DONE [#A] 39 - prezzi con sconto - evidenziare errori su sconto e ricarico :ordini:visual:evo:
+*** DONE [#A] 39 - prezzi con sconto - evidenziare errori su sconto e ricarico :ordini:visual:evo:ARCHIVE:
    CHIUSO: [2025-11-14 Fri 15:12]
    -  [2025-11-14 Fri 15:12] \\
      Logiche di errore inserite SOLO in Ordini fase controllo come definito in Excel.
@@ -344,13 +398,13 @@
    -  [2025-11-14 Fri 10:19] \\
      Da verificare - sono modalità di visualizzazione separate. 
      Possibile lasciare tutti i campi in modfica?
-*** DONE [#A] 41 - etichette colonna - SM: rendere “SI” in grassetto; stessa cosa per comodato :ordini:visual:evo:
+*** DONE [#A] 41 - etichette colonna - SM: rendere “SI” in grassetto; stessa cosa per comodato :ordini:visual:evo:ARCHIVE:
    CHIUSO: [2025-11-14 Fri 14:07]
    -  [2025-11-14 Fri 14:07] \\
      commit: ff7a6d4a
    -  [2025-11-14 Fri 10:19] \\
      Colorato o grassetto
-*** DONE [#A] 42 - etichette colonna - rinominare “Sconto” in “Scont. Medio” :ordini:visual:
+*** DONE [#A] 42 - etichette colonna - rinominare “Sconto” in “Scont. Medio” :ordini:visual:ARCHIVE:
     CLOSED: [2025-11-25 Tue 16:54]
    -  [2025-11-14 Fri 11:52] \\
      Per come la vedo io se il tema era risparmiare le colonne questo va in chiaro
@@ -358,11 +412,11 @@
 
      Inoltre non mi é chiaro il senso di definire 
      Scont. Medio quando non é una media di sconti ma é piatto.
-*** DONE [#A] 43 - visibilità prezzi - inviare ad AHR solo due decimali  :ordini:
+*** DONE [#A] 43 - visibilità prezzi - inviare ad AHR solo due decimali :ordini:ARCHIVE:
    CHIUSO: [2025-11-18 Tue 12:24]
    -  [2025-11-14 Fri 10:19] \\
      DA VERIFICARE - potrebbe creare problematiche di calcolo
-*** DONE [#A] 44 - etichette colonna - nascondere “Sc.Max” se non valorizzata :ordini:visual:evo:
+*** DONE [#A] 44 - etichette colonna - nascondere “Sc.Max” se non valorizzata :ordini:visual:evo:ARCHIVE:
    CHIUSO: [2025-11-14 Fri 14:11]
    -  [2025-11-14 Fri 14:10] \\
      commit: 6f840c7e
@@ -370,7 +424,7 @@
      Con ordine aperto nascondere per gli utenti la colonna Sc.Max che al momento non è valorizzata.
    -  [2025-11-14 Fri 10:19] \\
      Spostare in fondo alla tabella
-*** DONE [#B] 45 - barra info - lasciare “Informazioni aggiuntive” sempre aperta :ordini:evo:visual:mobile:zecchetti:
+*** DONE [#B] 45 - barra info - lasciare “Informazioni aggiuntive” sempre aperta :ordini:evo:visual:mobile:zecchetti:ARCHIVE:
     CLOSED: [2025-11-27 Thu 16:45]
     -  [2025-11-27 Thu 16:45] \\
       L.Z dovrebbe aver implementato questa funzione, disponibile con il prossimo
@@ -379,23 +433,34 @@
      Lasciare barra “Informazione aggiuntive” all’interno dell’ordine sempre aperta
    -  [2025-11-14 Fri 10:19] \\
      Nell'ordine Mobile c'è un campo "info aggiuntive" da lasciare semrpe espanso, rimuovere la compressione
-*** DONE [#C] 47 - salvataggio nota - memorizzare nota senza premere salva
+*** DONE [#C] 47 - salvataggio nota - memorizzare nota senza premere salva :ARCHIVE:
    -  [2025-11-17 Mon 15:36] \\
      Come comunicato durante l'incontro di settimana scorsa, questo comportamento non
      é possibile per come funziona la logica di salvataggio ordine/offerte. Il numero
      viene attribuito al momento del salvataggio perché se no ogni singola offerta
      non salvata va ad aggiungersi al conteggio totale degli ordini/offerte.
-*** DONE [#C] 48 - comandi da tastiera - cursore ritorna a primo campo dopo inserisci :evo:
+*** DONE [#C] 48 - comandi da tastiera - cursore ritorna a primo campo dopo inserisci :evo:ARCHIVE:
    CHIUSO: [2025-11-14 Fri 11:03]
    -  [2025-11-14 Fri 10:20] \\
      Il movimento è gestito da browser - Risulta complesso implementare una logica custom per il movimento
      è già possibile indietreggiare premendo Shift+TAB 2 volte
-*** DONE [#B] 49 - comandi da tastiera - rendere più visibile tasto “Inserisci” :evo:visual:ordini:offerte:
+*** DONE [#B] 49 - comandi da tastiera - rendere più visibile tasto “Inserisci” :evo:visual:ordini:offerte:ARCHIVE:
    CHIUSO: [2025-11-18 Tue 10:46]
    -  [2025-11-18 Tue 10:45] \\
      Implementazione completata, aggiunto bordo blu congruente alle drop-down e input
      selezionati in precedenza con il tab.
-*** TEST [#A] 50 - Rilettura personalizzato su ordine - aggiornare prezzi personalizzati con “Aggiorna ordine” :ordini:evo:
+*** DONE [#A] 50 - Rilettura personalizzato su ordine - aggiornare prezzi personalizzati con “Aggiorna ordine” :ordini:evo:
+    CLOSED: [2026-01-28 Wed 17:21]
+    -  [2025-12-23 Tue 12:21] \\
+      Implementazione destinazione zero implementata, in fase di test. 
+      Attualmente la destinazione tenta di pescare il listino dalla destinazione_zero
+      a prescindere.
+    -  [2025-12-18 Thu 11:05] \\
+      Per ora spostato il tasto anche in preview
+    -  [2025-12-11 Thu 15:44] \\
+      Sembrerebbe che l'aspettativa del cliente sia diversa dalla attuale
+      implementazione, credo che loro si aspettassero che il prezzo pescasse dal
+      database di ADHOC, non dal nostro. Inoltre il tasto gli serve in preview.
     -  [2025-12-02 Tue 17:45] \\
       Implementato tasto di aggiornamento ordine in modo da costringere la rilettura
       dei prezzi personalizzati.
@@ -428,16 +493,16 @@
    -  [2025-11-14 Fri 10:20] \\
     Rileggere su un ordine inviato e in attesa di approvazione il prezzo personalizzato 
     appena inserito nel listino del cliente su ahr anche tramite "Aggiorna ordine"
-*** DONE [#B] 51 - visualizzazione schermata - eliminare spazio grigio per allargare colonne :evo:visual:
+*** DONE [#B] 51 - visualizzazione schermata - eliminare spazio grigio per allargare colonne :evo:visual:ARCHIVE:
    CHIUSO: [2025-11-18 Tue 10:30]
    -  [2025-11-18 Tue 10:30] \\
      Implementazione completata sia per ordini che offerte. (commit:3c329ed2)
    Togliere spazio grighgio a sx per poter allargarele colenne di dati
-*** DONE [#A] 52 - dcz - campo descrittivo non editabile per descrizione dcz :ordini:visual:evo:
+*** DONE [#A] 52 - dcz - campo descrittivo non editabile per descrizione dcz :ordini:visual:evo:ARCHIVE:
    CHIUSO: [2025-11-14 Fri 13:52]
    -  [2025-11-14 Fri 10:20] \\
      Solo negli ordini!!! - Disabilitare o rimuovere. (serve solo per le offerte)
-*** TEST [#C] 53 - visibilità data evasione completa - mostrare in mobile :mobile:evo:visual:zecchetti:
+*** DONE [#C] 53 - visibilità data evasione completa - mostrare in mobile :mobile:evo:visual:zecchetti:
     CLOSED: [2025-11-27 Thu 16:50]
     -  [2025-11-27 Thu 16:46] \\
       Luca Zecchetti mi comunica che noi non sincronizziamo una data di evasione sulle
@@ -448,13 +513,12 @@
      Aggiungere la data di evasione nell'elenco degli ordini inevasi - 
      è importante individuare l'informazione dell'evasione dell'ordine.
      Aggiungere la prima data di evasione disponibile nell'elenco degli ordini lato mobile app
-*** DONE [#C] 55 - lettura e caricamento dati - errori nei calcoli nella sezione report
+*** DONE [#C] 55 - lettura e caricamento dati - errori nei calcoli nella sezione report :ARCHIVE:
    CHIUSO: [2025-11-17 Mon 15:38]
    -  [2025-11-14 Fri 15:30] \\
      Non chiaro verificare se c'é SD collegato
-*** TODO [#B] 56 - filtro ricerca interventi - aggiungere filtro “Stato di intervento” :evo:filter:
-*** DONE [#C] 57 - visualizzazione schermata - aumentare elementi per pagina a 50.000 :evo:visual:interventi:
-    CLOSED: [2025-11-24 Mon 17:24]
+*** TODO [#B] 56 - filtro ricerca interventi - aggiungere filtro “Stato di intervento” :evo:filter:ilyass:
+*** TODO [#C] 57 - visualizzazione schermata - aumentare elementi per pagina a 50.000 :evo:visual:interventi:
     -  [2025-11-24 Mon 17:24] \\
       Gli elementi per pagina sono già impostabili fino a 100 elementi. Se la richiesta é "50000", questo non é possibile.
    -  [2025-11-14 Fri 10:20] \\
@@ -462,7 +526,7 @@
 *** WARN [#C] 58 - secondo tecnico intervento - aggiungere possibilità gestione doppio tecnico :evo:
    -  [2025-11-17 Mon 15:39] \\
      Questa gestione é più complicata del previsto, da valutare con cliente.
-*** DONE [#B] 60 - Gruppo Articoli - mantenere solo 7 gruppi, possibilità multi-gruppo se semplice :bug:articoli:
+*** DONE [#B] 60 - Gruppo Articoli - mantenere solo 7 gruppi, possibilità multi-gruppo se semplice :bug:articoli:ARCHIVE:
     CLOSED: [2025-11-25 Tue 10:10]
     -  [2025-11-25 Tue 10:10] \\
       Gruppi richiesti implementati, per ora fatta un implementazione semplificata per
@@ -478,7 +542,7 @@
      1- Ecolabel,2- CAM, 3- Compostabile,4- 750ml, 5- Gruppo 1, 6- Gruppo 2, 7- Gruppo 3. Servirebbe anche di poter associare più gruppi ad un solo articoli (ma non è prioritario ora)
    -  [2025-11-14 Fri 10:20] \\
      Rinominare i Gruppi
-*** TODO [#C] 64 - richiesta indirizzo in nota semplice - precompilare mail agente in note semplici
+*** TODO [#C] 64 - richiesta indirizzo in nota semplice - precompilare mail agente in note semplici :evo:note:ilyass:
   -  [2025-11-14 Fri 10:20] \\
     In "Nota semplice" inserire l'indirizzo dell'agente collegato
 *** PEND [#B] 67 - lettura personalizzato offerta-ordine - personalizzati non letti su cc 3218-00 off. 326-2025 :bug:ordini:offerte:verifica:mobile:
@@ -493,11 +557,13 @@
      Verifca se c'é ticket associato
    -  [2025-11-14 Fri 10:20] \\
      NOV - Ticket in attesa di segnalazione analizzabile
-*** DONE [#C] 69 - Sincronizzazione dati
+*** DONE [#C] 69 - Sincronizzazione dati                               :ARCHIVE:
    CHIUSO: [2025-11-17 Mon 15:41]
    -  [2025-11-17 Mon 15:40] \\
      Duplicato di 34
-*** NEXT [#A] 71 - Inserimento nuovo articolo - inserimento non in fondo; coerente con ordine esistente :ordini:bug:replicate:
+*** PEND [#A] 71 - Inserimento nuovo articolo - inserimento non in fondo; coerente con ordine esistente :ordini:bug:replicate:ilyass:
+    -  [2026-02-02 Mon 15:42] \\
+      Implementazione fatta, da testare.
     -  [2025-11-25 Tue 14:04] \\
       Replicato il bug, se viene eliminato un articolo a metà l'articolo ha un bug di
       numerazione.
@@ -509,7 +575,7 @@
    -  [2025-11-14 Fri 11:14] \\
      Inserimento nuovo articolo. Inserito non in fondo. È necessario che venga inserito sempre di seguito agli altri.
      È avvenuto quando è stata modificata un'offerta in giorni successivi. La modifica effettuata è stata: inserimento di articolo (dettaglio offerta)
-*** DONE [#B] 72 - descrizione articolo - inserire limite massimo caratteri lato CRM :ordini:offerte:evo:
+*** DONE [#B] 72 - descrizione articolo - inserire limite massimo caratteri lato CRM :ordini:offerte:evo:ARCHIVE:
    CHIUSO: [2025-11-18 Tue 12:23]
    -  [2025-11-18 Tue 12:22] \\
      Purtroppo il massimo caratteri non é una gran metrica perché i font web non sono
@@ -535,13 +601,13 @@
    -  [2025-11-14 Fri 11:14] \\
      Inserimento Ordini/Offerte: il campo descrizione del'articolo ha un limite di caratteri lato ad hoc.
      Valutare di inserire un limite massimo per mostrare le informazioni nel campo "descrizione"
-*** DONE [#A] 73 - Tabelle - intestazione fissa durante lo scorrimento :ordini:visual:evo:
+*** DONE [#A] 73 - Tabelle - intestazione fissa durante lo scorrimento :ordini:visual:evo:ARCHIVE:
    CHIUSO: [2025-11-14 Fri 14:34]
    -  [2025-11-14 Fri 14:13] \\
      Confermo che esite nel dettaglio ordini -> position: "sticky"
    -  [2025-11-14 Fri 11:14] \\
      Appartentemente questa funzionalità esiste su altre parti.
-*** DONE [#A] 74 - Ordini del lunedì - sostituite entrambe le date → correggere logica :ordini:sync:bug:
+*** DONE [#A] 74 - Ordini del lunedì - sostituite entrambe le date → correggere logica :ordini:sync:bug:ARCHIVE:
     CLOSED: [2025-12-02 Tue 17:43]
     -  [2025-11-28 Fri 09:19] \\
       Daniele mi ha confermato che leggono il momento in cui viene syncronizzato
@@ -600,7 +666,7 @@
      determinano la data inserimento dell'ordine.
      Provo a guardarci e in caso verifico con Francesca.
 
-*** DONE [#B] GROUP: Aggiornamento modello caratteri word :evo:word:offerta:visual:
+*** DONE [#B] GROUP: Aggiornamento modello caratteri word :evo:word:offerta:visual:ARCHIVE:
     CLOSED: [2025-11-25 Tue 16:49]
     -  [2025-11-25 Tue 16:48] \\
       Migliorata ulteriormente (messo a 8) con trim a 250 caratteri.
@@ -622,8 +688,16 @@
 **** 70 - Stampa Offerta - modificare carattere descrizione prodotto in PDF/Word 
     -  [2025-11-24 Mon 17:28] \\
       Duplicato di 22
-*** TEST [#A] GROUP: "Riattivazione" Email conferma ordine e offerte.
+*** DONE [#A] GROUP: "Riattivazione" Email conferma ordine e offerte.
     CLOSED: [2025-11-27 Thu 15:23]
+    -  [2025-12-04 Thu 14:38] \\
+      Mi sono accorto che tutti i campi email degli agenti sono vuoti, di conseguenza
+      non possiamo inviare la e-mail all'agente in questo istante a meno che non
+      vengano compilati i campi. 
+      
+      Mi sono accorto inoltre su ad-hoc questo campo non esiste, ne su vista ne
+      tabella. 
+      Se non arrivano le mail all'agente il motivo é questo
     -  [2025-12-02 Tue 17:45] \\
       Prima implementazione completata da testare su staging. L'importante che questa
       funzionalità non rompa l'attuale funzionamento anche se possibilmente non invia
@@ -729,7 +803,10 @@
    -  [2025-11-14 Fri 10:16] \\
      NOV - Rilettura SYNC Fatture (sd-46207)
 
-*** TODO [#B] GROUP: Ordini Evasi :evasi:sync:bug:
+*** NEXT [#B] GROUP: Ordini Evasi                               :evasi:sync:bug:
+    :LOGBOOK:
+    CLOCK: [2025-12-05 Fri 15:40]--[2025-12-05 Fri 16:30] => 0:50
+    :END:
     -  [2025-11-28 Fri 09:20] \\
       Per questa situazione degli ordini evasi, credo sia intelligente aggiungere una
       validazione nel tool di test di paragone un check sull'evasione degli ordini.
@@ -753,7 +830,7 @@
       vi chiedo un controllo sull'ordine 19714 del 06/11/2023 del cc 2183 LEONE ANTICA TRATTORIA DI MACCARINELLI IMERIA 
       l'ordine appare rosso e in evaso sia nel web che in mobile, in realtà da ahr l'ordine risulta evaso con un ddt 9605 del 13/11/2024.
 
-*** DONE [#C] GROUP: Duplicazione Nota + Email generate :mail:bug:nota:
+*** DONE [#C] GROUP: Duplicazione Nota + Email generate  :mail:bug:nota:ARCHIVE:
    -  [2025-11-19 Wed 16:34] \\
      Il bug della duplicazione della nota é dovuto da problemi di connessione. 
      Nella casistica in cui la nota viene inviata e per qualche motivo la connessione
@@ -830,3 +907,12 @@
     -  [2025-12-02 Tue 17:42] \\
       Il meccanismo di attribuzione potenziale a cliente non mi é particolarmente
       chiaro, verificare con Francesca il meccanismo aspettato.
+*** DONE [#B] Stato clienti fa fede a destination_state potrebbe interessare anche mobile :bug:mobile:web:
+    CLOSED: [2026-01-15 Thu 11:09]
+    -  [2025-12-18 Thu 10:44] \\
+      Implementato lato web, da implementare lato mobile
+*** DONE [#B] Cambia email a commerciale@deterchimica           :bug:mobile:web:
+    CLOSED: [2026-01-15 Thu 11:08]
+    -  [2025-12-18 Thu 10:44] \\
+      Da comunicare a infra per il rilascio
+*** TODO [#B] Prodotto con connessione lenta non mostra tasti di inserimento. :bug:mobile:

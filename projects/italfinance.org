@@ -1,5 +1,14 @@
 * Italfinance :italfinance:
 ** TODO ITF2020001-1915 Richiamo servizi Facile.it :facile:
+   -  [2025-12-16 Tue 09:54] \\
+     Sono riuscito a creare un importazione totale, ma comunque ci sono dei buchi:
+     
+     - Status history
+     - Commissions
+     
+     check facileservice todo's for a better idea
+   -  [2025-12-10 Wed 10:31] \\
+     Sono stati aggiornati gli schemi ieri, sto implementado nuova versione
    -  [2025-12-02 Tue 11:48] \\
      Implementata typesafety per le chiamate di facile:
      - utenti

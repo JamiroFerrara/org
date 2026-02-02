@@ -1,9 +1,15 @@
 * Classificazioni EVO :cla:allitude:apb:
 ** APB-860 :860:
 *** Edit Massivo Flag 
-**** PEND Mettere la scelta flag come primo elemento da selezionare
+**** DONE Mettere la scelta flag come primo elemento da selezionare
+     CLOSED: [2025-12-03 Wed 12:28]
+     :LOGBOOK:
+     CLOCK: [2025-12-04 Thu 11:49]--[2025-12-04 Thu 12:49] => 1:00
+     :END:
+     -  [2025-12-03 Wed 10:57] \\
+       Tooltip
+       
      -  [2025-12-02 Tue 13:53] \\
-       Il colore rosso, non ha senso perché é un errore. 
        Io preselezionerei, in modo da non apparire vuoto a priori.
   - Evidenziarlo (es. colore o icona).
   - Aggiungere nota sotto titolo “EDIT MULTIPLO”: 
@@ -13,7 +19,10 @@
      CLOSED: [2025-12-02 Tue 14:03]
   - Usare ORDER BY sulla colonna nomeOrd della tabella CLA_*NOMIGERARCHICI**.
 
-**** PEND Rimuovere il filtro sui livelli
+**** DONE Rimuovere il filtro sui livelli
+     CLOSED: [2025-12-03 Wed 12:29]
+     -  [2025-12-03 Wed 10:57] \\
+       Apparentemente non é obbligatorio il livello
      -  [2025-12-02 Tue 14:05] \\
        Quindi dal 4 in poi a priori?
 **** DONE Correzione bug: modificando un flag il nodo viene svuotato
@@ -34,7 +43,8 @@
         Se metto selezione flag come obbligatorio, non ha molto senso avere il valore
         nessuna selezione dal momento che é obbliagtorio.
 *** Edit massivo risorse PO e Strutture delegate                                                                      
-**** PEND Ordinare i nodi per gerarchia (come per la ricerca FLAG)
+**** DONE Ordinare i nodi per gerarchia (come per la ricerca FLAG)
+     CLOSED: [2025-12-03 Wed 10:58]
      -  [2025-12-02 Tue 16:16] \\
        Presumibilmente si intende sempre l'ordinamento per NomeOrd
   - Visualizzazione più intuitiva.

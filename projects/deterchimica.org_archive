@@ -1,0 +1,98 @@
+* TODO [#B] Rilettura Ordini Approvati -  la numerazione ordine crm e non la numerazione riletta da ahr :bug:sync:ordini:
+  :PROPERTIES:
+  :ARCHIVE_TIME: 2025-12-03 Wed 15:01
+  :ARCHIVE_FILE: /home/jferrara/org/projects/deterchimica.org
+  :ARCHIVE_OLPATH: Deterchimica/DET-1566
+  :ARCHIVE_CATEGORY: deterchimica
+  :ARCHIVE_TODO: TODO
+  :END:
+  -  [2025-12-02 Tue 17:54] \\
+    Verifica Jamiro:
+    Effettivamente sembra aver letto il dato, ma non aver sostituito il
+    codice. 
+    - [ ] Aggiungi al tool di comparison il check del codice.
+    - [ ] Debug con dump di prod come mai non é stato sostituito.
+
+    1469 è 20728 presenta 1469 -> OK
+    1470 è 20733 presenta 1470 -> KO
+    1343 è 20739 presenta 1343 -> KO
+    1473 è 20744 presenta 1473 -> KO
+    1474 è 20743 presenta 1474 -> OK
+    1476 è 20747 presenta 1476 -> KO
+    1477 è 20748 presenta 1477 -> KO
+
+  - Buongiorno chiediamo una verifica,  
+    il sistema presenta per gli ordini approvati il 28/11/2025 la numerazione ordine crm e non la numerazione riletta da ahr: esempio cc8252-00 presenta ORD0001469 anzi che 20728 . 
+    Sia in WEB che in MOBILE.  
+
+    1469 è 20706 CORRETTO Presenta n. 20706 data ord. 27/11/2025 Data approvazione 28/11/2025 data in AHR 28/11/2025 
+    1469 è 20728 presenta 1469 
+    1470 è 20733 presenta 1470 
+    1343 è 20739 presenta 1343 
+    1473 è 20744 presenta 1473 
+    1474 è 20743 presenta 1474 
+    1476 è 20747 presenta 1476 
+    1477 è 20748 presenta 1477
+* TODO [#B] Rilettura Ordini Approvati -  la numerazione ordine crm e non la numerazione riletta da ahr :bug:sync:ordini:
+  :PROPERTIES:
+  :ARCHIVE_TIME: 2025-12-03 Wed 15:01
+  :ARCHIVE_FILE: /home/jferrara/org/projects/deterchimica.org
+  :ARCHIVE_OLPATH: Deterchimica/DET-1566
+  :ARCHIVE_CATEGORY: deterchimica
+  :ARCHIVE_TODO: TODO
+  :END:
+  -  [2025-12-02 Tue 17:54] \\
+    Verifica Jamiro:
+    Effettivamente sembra aver letto il dato, ma non aver sostituito il
+    codice. 
+    - [ ] Aggiungi al tool di comparison il check del codice.
+    - [ ] Debug con dump di prod come mai non é stato sostituito.
+
+    1469 è 20728 presenta 1469 -> OK
+    1470 è 20733 presenta 1470 -> KO
+    1343 è 20739 presenta 1343 -> KO
+    1473 è 20744 presenta 1473 -> KO
+    1474 è 20743 presenta 1474 -> OK
+    1476 è 20747 presenta 1476 -> KO
+    1477 è 20748 presenta 1477 -> KO
+
+  - Buongiorno chiediamo una verifica,  
+    il sistema presenta per gli ordini approvati il 28/11/2025 la numerazione ordine crm e non la numerazione riletta da ahr: esempio cc8252-00 presenta ORD0001469 anzi che 20728 . 
+    Sia in WEB che in MOBILE.  
+
+    1469 è 20706 CORRETTO Presenta n. 20706 data ord. 27/11/2025 Data approvazione 28/11/2025 data in AHR 28/11/2025 
+    1469 è 20728 presenta 1469 
+    1470 è 20733 presenta 1470 
+    1343 è 20739 presenta 1343 
+    1473 è 20744 presenta 1473 
+    1474 è 20743 presenta 1474 
+    1476 è 20747 presenta 1476 
+    1477 è 20748 presenta 1477
+* DONE [#A] 39 - prezzi con sconto - evidenziare errori su sconto e ricarico :ordini:visual:evo:ARCHIVE:
+  :PROPERTIES:
+  :ARCHIVE_TIME: 2026-01-23 Fri 14:36
+  :ARCHIVE_FILE: /home/jferrara/org/projects/deterchimica.org
+  :ARCHIVE_OLPATH: Deterchimica/DET-1546
+  :ARCHIVE_CATEGORY: deterchimica
+  :ARCHIVE_TODO: DONE
+  :END:
+ CHIUSO: [2025-11-14 Fri 15:12]
+ -  [2025-11-14 Fri 15:12] \\
+   Logiche di errore inserite SOLO in Ordini fase controllo come definito in Excel.
+ -  [2025-11-14 Fri 10:59] \\
+   Per prezzi con sconto sia visibile in fattura che non visibili in fattura sottolineare errore 
+   di cella sia su sconto (rosso dal 30.99% in su) che ricarico (rosso da 33.99% in giù)
+* DONE [#A] 39 - prezzi con sconto - evidenziare errori su sconto e ricarico :ordini:visual:evo:ARCHIVE:
+  :PROPERTIES:
+  :ARCHIVE_TIME: 2026-01-23 Fri 14:36
+  :ARCHIVE_FILE: /home/jferrara/org/projects/deterchimica.org
+  :ARCHIVE_OLPATH: Deterchimica/DET-1546
+  :ARCHIVE_CATEGORY: deterchimica
+  :ARCHIVE_TODO: DONE
+  :END:
+ CHIUSO: [2025-11-14 Fri 15:12]
+ -  [2025-11-14 Fri 15:12] \\
+   Logiche di errore inserite SOLO in Ordini fase controllo come definito in Excel.
+ -  [2025-11-14 Fri 10:59] \\
+   Per prezzi con sconto sia visibile in fattura che non visibili in fattura sottolineare errore 
+   di cella sia su sconto (rosso dal 30.99% in su) che ricarico (rosso da 33.99% in giù)
